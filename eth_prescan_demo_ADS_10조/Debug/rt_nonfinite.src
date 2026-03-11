@@ -1,0 +1,1066 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\cc11928a --dep-file=rt_nonfinite.d -c99 --fp-model=1cFLNRSTZ -D__CPU__=tc38x -D__CPU_TC38X__ --core=tc1.6.2 -D__CPU__=tc38x -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Geth/Eth -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\Phy_Rtl8211f -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\port\\\\include -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\UART -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Platform/Tricore/Compilers -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Ssw/TC38A -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Dtm_PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Platform -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Mtu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/If/Ccu6If -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Smu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Comm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Math -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Platform/Tricore -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5/Psi5 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Port/Io -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Fce/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi/SpiMaster -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Hssl/Hssl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dts/Dts -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Smu/Smu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/Icu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/TPwm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Scu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Evadc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Convctrl/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Can/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/If -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gpt12/IncrEnc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Edsadc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tim/In -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dts -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Src -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Flash/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Pwm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Mtu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Fce/Crc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tim/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Sent/Sent -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dma/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dma -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Edsadc/Edsadc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Dtm_PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Lib/InternalMux -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Can/Can -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Sfr -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Lib/DataHandling -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Impl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Sfr/TC38A -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Evadc/Adc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Bsp -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/General -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Can -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Sfr/TC38A/_Reg -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Trig -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5s -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tim -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Configurations -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/TimerWithTrigger -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Pms/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Scu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Lib -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Stm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dma/Dma -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Geth/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Eray/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Msc/Msc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Src/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu/Trap -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom/Iom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Spi -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Port -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Flash -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Hssl/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/I2c/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Lin -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Time -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_PinMap -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Eray/Eray -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Pms -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Port/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gpt12/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Sent -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Hssl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/PwmBc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Eray -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Stm/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Asc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Geth -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi/SpiSlave -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Msc/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Stm/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Ssw -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/StdIf -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Msc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Sent/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/I2c -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu/Irq -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5s/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Configurations/Debug -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dts/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/_Utilities -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Ssw/TC38A/Tricore -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Pwm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Fce -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Evadc/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gpt12 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5s/Psi5s -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Edsadc/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/I2c/I2c -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom/Driver -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Smu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Convctrl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/PwmHl -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o rt_nonfinite.src ../rt_nonfinite.c"
+	.compiler_name		"ctc"
+	;source	'../rt_nonfinite.c'
+
+	
+$TC162
+	
+	.sdecl	'.text.rt_nonfinite.rt_InitInfAndNaN',code,cluster('rt_InitInfAndNaN')
+	.sect	'.text.rt_nonfinite.rt_InitInfAndNaN'
+	.align	2
+	
+	.global	rt_InitInfAndNaN
+; Function rt_InitInfAndNaN
+.L20:
+rt_InitInfAndNaN:	.type	func
+	movh.a	a15,#@his(rtNaN)
+	lea	a15,[a15]@los(rtNaN)
+.L106:
+	call	rtGetNaN
+.L90:
+	st.d	[a15]0,e2
+.L107:
+	movh.a	a15,#@his(rtNaNF)
+	lea	a15,[a15]@los(rtNaNF)
+.L108:
+	call	rtGetNaNF
+.L109:
+	st.w	[a15],d2
+.L110:
+	movh.a	a15,#@his(rtInf)
+	lea	a15,[a15]@los(rtInf)
+.L111:
+	call	rtGetInf
+.L112:
+	st.d	[a15]0,e2
+.L113:
+	movh.a	a15,#@his(rtInfF)
+	lea	a15,[a15]@los(rtInfF)
+.L114:
+	call	rtGetInfF
+.L115:
+	st.w	[a15],d2
+.L116:
+	movh.a	a15,#@his(rtMinusInf)
+	lea	a15,[a15]@los(rtMinusInf)
+.L117:
+	call	rtGetMinusInf
+.L118:
+	st.d	[a15]0,e2
+.L119:
+	movh.a	a15,#@his(rtMinusInfF)
+	lea	a15,[a15]@los(rtMinusInfF)
+.L120:
+	call	rtGetMinusInfF
+.L121:
+	st.w	[a15],d2
+.L122:
+	ret
+.L70:
+	
+__rt_InitInfAndNaN_function_end:
+	.size	rt_InitInfAndNaN,__rt_InitInfAndNaN_function_end-rt_InitInfAndNaN
+.L37:
+	; End of function
+	
+	.sdecl	'.text.rt_nonfinite.rtIsInf',code,cluster('rtIsInf')
+	.sect	'.text.rt_nonfinite.rtIsInf'
+	.align	2
+	
+	.global	rtIsInf
+; Function rtIsInf
+.L22:
+rtIsInf:	.type	func
+	mov	e8,d5,d4
+.L127:
+	movh.a	a15,#@his(rtInf)
+	lea	a15,[a15]@los(rtInf)
+	ld.d	e6,[a15]0
+.L92:
+	mov	e4,d9,d8
+.L91:
+	call	__d_feq
+.L128:
+	jne	d2,#0,.L2
+.L129:
+	movh.a	a15,#@his(rtMinusInf)
+	lea	a15,[a15]@los(rtMinusInf)
+	ld.d	e6,[a15]0
+.L93:
+	mov	e4,d9,d8
+.L94:
+	call	__d_feq
+	jeq	d2,#0,.L3
+.L2:
+	mov	d2,#1
+.L130:
+	j	.L4
+.L3:
+	mov	d2,#0
+.L4:
+	j	.L5
+.L5:
+	ret
+.L74:
+	
+__rtIsInf_function_end:
+	.size	rtIsInf,__rtIsInf_function_end-rtIsInf
+.L42:
+	; End of function
+	
+	.sdecl	'.text.rt_nonfinite.rtIsInfF',code,cluster('rtIsInfF')
+	.sect	'.text.rt_nonfinite.rtIsInfF'
+	.align	2
+	
+	.global	rtIsInfF
+; Function rtIsInfF
+.L24:
+rtIsInfF:	.type	func
+	movh.a	a15,#@his(rtInfF)
+	lea	a15,[a15]@los(rtInfF)
+	ld.w	d15,[a15]
+.L135:
+	cmp.f	d15,d4,d15
+	jnz.t	d15:1,.L6
+.L136:
+	movh.a	a15,#@his(rtMinusInfF)
+	lea	a15,[a15]@los(rtMinusInfF)
+	ld.w	d15,[a15]
+.L137:
+	cmp.f	d15,d4,d15
+	extr.u	d15,d15,#1,#1
+	jeq	d15,#0,.L7
+.L6:
+	mov	d2,#1
+.L138:
+	j	.L8
+.L7:
+	mov	d2,#0
+.L8:
+	j	.L9
+.L9:
+	ret
+.L77:
+	
+__rtIsInfF_function_end:
+	.size	rtIsInfF,__rtIsInfF_function_end-rtIsInfF
+.L47:
+	; End of function
+	
+	.sdecl	'.text.rt_nonfinite.rtIsNaN',code,cluster('rtIsNaN')
+	.sect	'.text.rt_nonfinite.rtIsNaN'
+	.align	2
+	
+	.global	rtIsNaN
+; Function rtIsNaN
+.L26:
+rtIsNaN:	.type	func
+	j	.L10
+.L95:
+	call	__d_dtof
+	mov	d4,d2
+	call	rtIsNaNF
+.L96:
+	j	.L11
+.L10:
+	mov	d2,#0
+.L97:
+	mov	d0,d5
+.L143:
+	movh	d15,#32752
+.L144:
+	and	d0,d15
+.L145:
+	movh	d15,#32752
+.L146:
+	jne	d15,d0,.L12
+.L147:
+	insert	d15,d5,#0,#20,#12
+.L148:
+	jne	d15,#0,.L13
+.L149:
+	jeq	d4,#0,.L14
+.L13:
+	mov	d2,#1
+.L14:
+.L12:
+.L11:
+	j	.L15
+.L15:
+	ret
+.L80:
+	
+__rtIsNaN_function_end:
+	.size	rtIsNaN,__rtIsNaN_function_end-rtIsNaN
+.L52:
+	; End of function
+	
+	.sdecl	'.text.rt_nonfinite.rtIsNaNF',code,cluster('rtIsNaNF')
+	.sect	'.text.rt_nonfinite.rtIsNaNF'
+	.align	2
+	
+	.global	rtIsNaNF
+; Function rtIsNaNF
+.L28:
+rtIsNaNF:	.type	func
+	mov	d2,#0
+.L154:
+	movh	d0,#32640
+.L155:
+	and	d0,d4
+.L156:
+	movh	d15,#32640
+.L157:
+	jne	d15,d0,.L16
+.L158:
+	insert	d15,d4,#0,#23,#9
+.L159:
+	jeq	d15,#0,.L17
+.L160:
+	mov	d2,#1
+.L17:
+.L16:
+	j	.L18
+.L18:
+	ret
+.L86:
+	
+__rtIsNaNF_function_end:
+	.size	rtIsNaNF,__rtIsNaNF_function_end-rtIsNaNF
+.L57:
+	; End of function
+	
+	.sdecl	'.bss.rt_nonfinite.rtInf',data,cluster('rtInf')
+	.sect	'.bss.rt_nonfinite.rtInf'
+	.global	rtInf
+	.align	4
+rtInf:	.type	object
+	.size	rtInf,8
+	.space	8
+	.sdecl	'.bss.rt_nonfinite.rtMinusInf',data,cluster('rtMinusInf')
+	.sect	'.bss.rt_nonfinite.rtMinusInf'
+	.global	rtMinusInf
+	.align	4
+rtMinusInf:	.type	object
+	.size	rtMinusInf,8
+	.space	8
+	.sdecl	'.bss.rt_nonfinite.rtNaN',data,cluster('rtNaN')
+	.sect	'.bss.rt_nonfinite.rtNaN'
+	.global	rtNaN
+	.align	4
+rtNaN:	.type	object
+	.size	rtNaN,8
+	.space	8
+	.sdecl	'.bss.rt_nonfinite.rtInfF',data,cluster('rtInfF')
+	.sect	'.bss.rt_nonfinite.rtInfF'
+	.global	rtInfF
+	.align	2
+rtInfF:	.type	object
+	.size	rtInfF,4
+	.space	4
+	.sdecl	'.bss.rt_nonfinite.rtMinusInfF',data,cluster('rtMinusInfF')
+	.sect	'.bss.rt_nonfinite.rtMinusInfF'
+	.global	rtMinusInfF
+	.align	2
+rtMinusInfF:	.type	object
+	.size	rtMinusInfF,4
+	.space	4
+	.sdecl	'.bss.rt_nonfinite.rtNaNF',data,cluster('rtNaNF')
+	.sect	'.bss.rt_nonfinite.rtNaNF'
+	.global	rtNaNF
+	.align	2
+rtNaNF:	.type	object
+	.size	rtNaNF,4
+	.space	4
+	.calls	'rtIsInf','__d_feq'
+	.calls	'rtIsNaN','__d_dtof'
+	.calls	'rt_InitInfAndNaN','rtGetNaN'
+	.calls	'rt_InitInfAndNaN','rtGetNaNF'
+	.calls	'rt_InitInfAndNaN','rtGetInf'
+	.calls	'rt_InitInfAndNaN','rtGetInfF'
+	.calls	'rt_InitInfAndNaN','rtGetMinusInf'
+	.calls	'rt_InitInfAndNaN','rtGetMinusInfF'
+	.calls	'rtIsNaN','rtIsNaNF'
+	.calls	'rt_InitInfAndNaN','',0
+	.calls	'rtIsInf','',0
+	.calls	'rtIsInfF','',0
+	.calls	'rtIsNaN','',0
+	.extern	rtGetNaN
+	.extern	rtGetNaNF
+	.extern	rtGetInf
+	.extern	rtGetInfF
+	.extern	rtGetMinusInf
+	.extern	rtGetMinusInfF
+	.extern	__d_feq
+	.extern	__d_dtof
+	.calls	'rtIsNaNF','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L30:
+	.word	678
+	.half	3
+	.word	.L31
+	.byte	4
+.L29:
+	.byte	1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L32
+.L71:
+	.byte	2
+	.byte	'unsigned int',0,4,7
+.L73:
+	.byte	2
+	.byte	'unsigned char',0,1,8
+.L75:
+	.byte	2
+	.byte	'double',0,8,4
+.L78:
+	.byte	2
+	.byte	'float',0,4,4,3,1,44,3,8,4
+	.byte	'wordL',0
+	.word	163
+	.byte	4,2,35,0,4
+	.byte	'wordH',0
+	.word	163
+	.byte	4,2,35,4,0
+.L84:
+	.byte	3,1,43,9,8,4
+	.byte	'words',0
+	.word	215
+	.byte	8,2,35,0,0,5,1,51,3,4,4
+	.byte	'wordLreal',0
+	.word	206
+	.byte	4,2,35,0,4
+	.byte	'wordLuint',0
+	.word	163
+	.byte	4,2,35,0,0
+.L88:
+	.byte	3,1,50,9,4,4
+	.byte	'wordL',0
+	.word	272
+	.byte	4,2,35,0,0,6
+	.byte	'rtGetNaN',0,2,26,15
+	.word	196
+	.byte	1,1,1,1,6
+	.byte	'rtGetNaNF',0,2,27,17
+	.word	206
+	.byte	1,1,1,1,6
+	.byte	'rtGetInf',0,3,26,15
+	.word	196
+	.byte	1,1,1,1,6
+	.byte	'rtGetInfF',0,3,27,17
+	.word	206
+	.byte	1,1,1,1,6
+	.byte	'rtGetMinusInf',0,3,28,15
+	.word	196
+	.byte	1,1,1,1,6
+	.byte	'rtGetMinusInfF',0,3,29,17
+	.word	206
+	.byte	1,1,1,1,2
+	.byte	'short int',0,2,5,7
+	.byte	'__wchar_t',0,4,1,1
+	.word	476
+	.byte	7
+	.byte	'__size_t',0,4,1,1
+	.word	163
+	.byte	2
+	.byte	'int',0,4,5,7
+	.byte	'__ptrdiff_t',0,4,1,1
+	.word	524
+	.byte	8,1,9
+	.word	551
+	.byte	7
+	.byte	'__codeptr',0,4,1,1
+	.word	553
+	.byte	7
+	.byte	'size_t',0,5,24,25
+	.word	163
+	.byte	7
+	.byte	'uint32_T',0,6,56,22
+	.word	163
+	.byte	7
+	.byte	'real32_T',0,6,57,15
+	.word	206
+	.byte	7
+	.byte	'real_T',0,6,64,16
+	.word	196
+	.byte	7
+	.byte	'boolean_T',0,6,66,23
+	.word	179
+	.byte	2
+	.byte	'char',0,1,6,7
+	.byte	'char_T',0,6,70,14
+	.word	658
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L31:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,19,1,58,15,59,15,57,15,11,15
+	.byte	0,0,4,13,0,3,8,73,19,11,15,56,9,0,0,5,23,1,58,15,59,15,57,15,11,15,0,0,6,46,0,3,8,58,15,59,15,57,15,73
+	.byte	19,54,15,39,12,63,12,60,12,0,0,7,22,0,3,8,58,15,59,15,57,15,73,19,0,0,8,21,0,54,15,0,0,9,15,0,73,19,0
+	.byte	0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L32:
+	.word	.L99-.L98
+.L98:
+	.half	3
+	.word	.L101-.L100
+.L100:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'C:\\Infineon\\AURIX-Studio-1.10.10\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0,0
+	.byte	'..\\rt_nonfinite.h',0,0,0,0
+	.byte	'..\\rtGetNaN.h',0,0,0,0
+	.byte	'..\\rtGetInf.h',0,0,0,0
+	.byte	'../rt_nonfinite.c',0,0,0,0
+	.byte	'stddef.h',0,1,0,0
+	.byte	'..\\rtwtypes.h',0,0,0,0,0
+.L101:
+.L99:
+	.sdecl	'.debug_info',debug,cluster('rt_InitInfAndNaN')
+	.sect	'.debug_info'
+.L33:
+	.word	236
+	.half	3
+	.word	.L34
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L36,.L35
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rt_InitInfAndNaN',0,1,41,6,1,1,1
+	.word	.L20,.L70,.L19
+	.byte	4
+	.byte	'realSize',0,1,41,30
+	.word	.L71,.L72
+	.byte	5
+	.word	.L20,.L70
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rt_InitInfAndNaN')
+	.sect	'.debug_abbrev'
+.L34:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rt_InitInfAndNaN')
+	.sect	'.debug_line'
+.L35:
+	.word	.L103-.L102
+.L102:
+	.half	3
+	.word	.L105-.L104
+.L104:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../rt_nonfinite.c',0,0,0,0,0
+.L105:
+	.byte	5,3,7,0,5,2
+	.word	.L20
+	.byte	3,43,1,5,19,9
+	.half	.L106-.L20
+	.byte	1,5,9,9
+	.half	.L90-.L106
+	.byte	1,5,3,9
+	.half	.L107-.L90
+	.byte	3,1,1,5,21,9
+	.half	.L108-.L107
+	.byte	1,5,10,9
+	.half	.L109-.L108
+	.byte	1,5,3,9
+	.half	.L110-.L109
+	.byte	3,1,1,5,19,9
+	.half	.L111-.L110
+	.byte	1,5,9,9
+	.half	.L112-.L111
+	.byte	1,5,3,9
+	.half	.L113-.L112
+	.byte	3,1,1,5,21,9
+	.half	.L114-.L113
+	.byte	1,5,10,9
+	.half	.L115-.L114
+	.byte	1,5,3,9
+	.half	.L116-.L115
+	.byte	3,1,1,5,29,9
+	.half	.L117-.L116
+	.byte	1,5,14,9
+	.half	.L118-.L117
+	.byte	1,5,3,9
+	.half	.L119-.L118
+	.byte	3,1,1,5,31,9
+	.half	.L120-.L119
+	.byte	1,5,15,9
+	.half	.L121-.L120
+	.byte	1,5,1,9
+	.half	.L122-.L121
+	.byte	3,1,1,7,9
+	.half	.L37-.L122
+	.byte	0,1,1
+.L103:
+	.sdecl	'.debug_ranges',debug,cluster('rt_InitInfAndNaN')
+	.sect	'.debug_ranges'
+.L36:
+	.word	-1,.L20,0,.L37-.L20,0,0
+	.sdecl	'.debug_info',debug,cluster('rtIsInf')
+	.sect	'.debug_info'
+.L38:
+	.word	228
+	.half	3
+	.word	.L39
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L41,.L40
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rtIsInf',0,1,53,11
+	.word	.L73
+	.byte	1,1,1
+	.word	.L22,.L74,.L21
+	.byte	4
+	.byte	'value',0,1,53,26
+	.word	.L75,.L76
+	.byte	5
+	.word	.L22,.L74
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rtIsInf')
+	.sect	'.debug_abbrev'
+.L39:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rtIsInf')
+	.sect	'.debug_line'
+.L40:
+	.word	.L124-.L123
+.L123:
+	.half	3
+	.word	.L126-.L125
+.L125:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../rt_nonfinite.c',0,0,0,0,0
+.L126:
+	.byte	5,11,7,0,5,2
+	.word	.L22
+	.byte	3,52,1,5,30,9
+	.half	.L127-.L22
+	.byte	3,2,1,5,28,9
+	.half	.L92-.L127
+	.byte	1,5,23,9
+	.half	.L128-.L92
+	.byte	1,5,46,7,9
+	.half	.L129-.L128
+	.byte	1,5,44,9
+	.half	.L93-.L129
+	.byte	1,5,58,9
+	.half	.L2-.L93
+	.byte	1,5,63,9
+	.half	.L130-.L2
+	.byte	1,5,58,9
+	.half	.L3-.L130
+	.byte	1,5,3,9
+	.half	.L4-.L3
+	.byte	1,5,1,9
+	.half	.L5-.L4
+	.byte	3,1,1,7,9
+	.half	.L42-.L5
+	.byte	0,1,1
+.L124:
+	.sdecl	'.debug_ranges',debug,cluster('rtIsInf')
+	.sect	'.debug_ranges'
+.L41:
+	.word	-1,.L22,0,.L42-.L22,0,0
+	.sdecl	'.debug_info',debug,cluster('rtIsInfF')
+	.sect	'.debug_info'
+.L43:
+	.word	229
+	.half	3
+	.word	.L44
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L46,.L45
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rtIsInfF',0,1,59,11
+	.word	.L73
+	.byte	1,1,1
+	.word	.L24,.L77,.L23
+	.byte	4
+	.byte	'value',0,1,59,29
+	.word	.L78,.L79
+	.byte	5
+	.word	.L24,.L77
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rtIsInfF')
+	.sect	'.debug_abbrev'
+.L44:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rtIsInfF')
+	.sect	'.debug_line'
+.L45:
+	.word	.L132-.L131
+.L131:
+	.half	3
+	.word	.L134-.L133
+.L133:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../rt_nonfinite.c',0,0,0,0,0
+.L134:
+	.byte	5,32,7,0,5,2
+	.word	.L24
+	.byte	3,60,1,5,23,9
+	.half	.L135-.L24
+	.byte	1,5,51,9
+	.half	.L136-.L135
+	.byte	1,5,49,9
+	.half	.L137-.L136
+	.byte	1,5,64,9
+	.half	.L6-.L137
+	.byte	1,5,69,9
+	.half	.L138-.L6
+	.byte	1,5,64,9
+	.half	.L7-.L138
+	.byte	1,5,3,9
+	.half	.L8-.L7
+	.byte	1,5,1,9
+	.half	.L9-.L8
+	.byte	3,1,1,7,9
+	.half	.L47-.L9
+	.byte	0,1,1
+.L132:
+	.sdecl	'.debug_ranges',debug,cluster('rtIsInfF')
+	.sect	'.debug_ranges'
+.L46:
+	.word	-1,.L24,0,.L47-.L24,0,0
+	.sdecl	'.debug_info',debug,cluster('rtIsNaN')
+	.sect	'.debug_info'
+.L48:
+	.word	339
+	.half	3
+	.word	.L49
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L51,.L50
+	.byte	2
+	.word	.L29
+	.byte	3,1,72,5,8,4
+	.byte	'bitVal',0
+	.word	.L84
+	.byte	8,2,35,0,4
+	.byte	'fltVal',0
+	.word	.L75
+	.byte	8,2,35,0,0,5
+	.byte	'rtIsNaN',0,1,65,11
+	.word	.L73
+	.byte	1,1,1
+	.word	.L26,.L80,.L25
+	.byte	6
+	.byte	'value',0,1,65,26
+	.word	.L75,.L81
+	.byte	7
+	.word	.L26,.L80
+	.byte	8
+	.byte	'result',0,1,67,13
+	.word	.L73,.L82
+	.byte	8
+	.byte	'bitsPerReal',0,1,68,10
+	.word	.L71,.L83
+	.byte	7
+	.word	.L10,.L11
+	.byte	9
+	.byte	'tmpVal',0,1,75,7
+	.word	172,.L85
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rtIsNaN')
+	.sect	'.debug_abbrev'
+.L49:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,23,1,58,15,59,15,57,15,11,15,0,0
+	.byte	4,13,0,3,8,73,16,11,15,56,9,0,0,5,46,1,3,8,58,15,59,15,57,15,73,16,54,15,39,12,63,12,17,1,18,1,64,6,0
+	.byte	0,6,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,7,11,1,17,1,18,1,0,0,8,52,0,3,8,58,15,59,15,57,15,73,16,2
+	.byte	6,0,0,9,52,0,3,8,58,15,59,15,57,15,73,19,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rtIsNaN')
+	.sect	'.debug_line'
+.L50:
+	.word	.L140-.L139
+.L139:
+	.half	3
+	.word	.L142-.L141
+.L141:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../rt_nonfinite.c',0,0,0,0,0
+.L142:
+	.byte	5,3,7,0,5,2
+	.word	.L26
+	.byte	3,196,0,1,5,23,9
+	.half	.L95-.L26
+	.byte	3,1,1,5,39,9
+	.half	.L96-.L95
+	.byte	1,5,81,9
+	.half	.L10-.L96
+	.byte	3,8,1,5,46,9
+	.half	.L97-.L10
+	.byte	1,5,55,9
+	.half	.L143-.L97
+	.byte	1,5,53,9
+	.half	.L144-.L143
+	.byte	1,5,70,9
+	.half	.L145-.L144
+	.byte	1,5,26,9
+	.half	.L146-.L145
+	.byte	1,5,55,7,9
+	.half	.L147-.L146
+	.byte	3,1,1,5,28,9
+	.half	.L148-.L147
+	.byte	1,5,54,7,9
+	.half	.L149-.L148
+	.byte	3,1,1,5,81,7,9
+	.half	.L13-.L149
+	.byte	3,126,1,5,3,9
+	.half	.L11-.L13
+	.byte	3,5,1,5,1,9
+	.half	.L15-.L11
+	.byte	3,1,1,7,9
+	.half	.L52-.L15
+	.byte	0,1,1
+.L140:
+	.sdecl	'.debug_ranges',debug,cluster('rtIsNaN')
+	.sect	'.debug_ranges'
+.L51:
+	.word	-1,.L26,0,.L52-.L26,0,0
+	.sdecl	'.debug_info',debug,cluster('rtIsNaNF')
+	.sect	'.debug_info'
+.L53:
+	.word	246
+	.half	3
+	.word	.L54
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L56,.L55
+	.byte	2
+	.word	.L29
+	.byte	3
+	.byte	'rtIsNaNF',0,1,87,11
+	.word	.L73
+	.byte	1,1,1
+	.word	.L28,.L86,.L27
+	.byte	4
+	.byte	'value',0,1,87,29
+	.word	.L78,.L87
+	.byte	5
+	.word	.L28,.L86
+	.byte	6
+	.byte	'tmp',0,1,89,14
+	.word	.L88,.L89
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('rtIsNaNF')
+	.sect	'.debug_abbrev'
+.L54:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('rtIsNaNF')
+	.sect	'.debug_line'
+.L55:
+	.word	.L151-.L150
+.L150:
+	.half	3
+	.word	.L153-.L152
+.L152:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../rt_nonfinite.c',0,0,0,0,0
+.L153:
+	.byte	5,72,7,0,5,2
+	.word	.L28
+	.byte	3,218,0,1,5,46,9
+	.half	.L154-.L28
+	.byte	1,5,44,9
+	.half	.L155-.L154
+	.byte	1,5,61,9
+	.half	.L156-.L155
+	.byte	1,5,23,9
+	.half	.L157-.L156
+	.byte	1,5,43,7,9
+	.half	.L158-.L157
+	.byte	3,1,1,5,57,9
+	.half	.L159-.L158
+	.byte	1,5,72,7,9
+	.half	.L160-.L159
+	.byte	3,127,1,5,3,9
+	.half	.L16-.L160
+	.byte	1,5,1,9
+	.half	.L18-.L16
+	.byte	3,2,1,7,9
+	.half	.L57-.L18
+	.byte	0,1,1
+.L151:
+	.sdecl	'.debug_ranges',debug,cluster('rtIsNaNF')
+	.sect	'.debug_ranges'
+.L56:
+	.word	-1,.L28,0,.L57-.L28,0,0
+	.sdecl	'.debug_info',debug,cluster('rtInf')
+	.sect	'.debug_info'
+.L58:
+	.word	182
+	.half	3
+	.word	.L59
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'rtInf',0,4,30,8
+	.word	.L75
+	.byte	1,5,3
+	.word	rtInf
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rtInf')
+	.sect	'.debug_abbrev'
+.L59:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('rtMinusInf')
+	.sect	'.debug_info'
+.L60:
+	.word	187
+	.half	3
+	.word	.L61
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'rtMinusInf',0,4,31,8
+	.word	.L75
+	.byte	1,5,3
+	.word	rtMinusInf
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rtMinusInf')
+	.sect	'.debug_abbrev'
+.L61:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('rtNaN')
+	.sect	'.debug_info'
+.L62:
+	.word	182
+	.half	3
+	.word	.L63
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'rtNaN',0,4,32,8
+	.word	.L75
+	.byte	1,5,3
+	.word	rtNaN
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rtNaN')
+	.sect	'.debug_abbrev'
+.L63:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('rtInfF')
+	.sect	'.debug_info'
+.L64:
+	.word	183
+	.half	3
+	.word	.L65
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'rtInfF',0,4,33,10
+	.word	.L78
+	.byte	1,5,3
+	.word	rtInfF
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rtInfF')
+	.sect	'.debug_abbrev'
+.L65:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('rtMinusInfF')
+	.sect	'.debug_info'
+.L66:
+	.word	188
+	.half	3
+	.word	.L67
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'rtMinusInfF',0,4,34,10
+	.word	.L78
+	.byte	1,5,3
+	.word	rtMinusInfF
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rtMinusInfF')
+	.sect	'.debug_abbrev'
+.L67:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('rtNaNF')
+	.sect	'.debug_info'
+.L68:
+	.word	183
+	.half	3
+	.word	.L69
+	.byte	4,1
+	.byte	'../rt_nonfinite.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L29
+	.byte	3
+	.byte	'rtNaNF',0,4,35,10
+	.word	.L78
+	.byte	1,5,3
+	.word	rtNaNF
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rtNaNF')
+	.sect	'.debug_abbrev'
+.L69:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('rtIsInf')
+	.sect	'.debug_loc'
+.L21:
+	.word	-1,.L22,0,.L74-.L22
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L76:
+	.word	-1,.L22,0,.L91-.L22
+	.half	2
+	.byte	144,34
+	.word	.L92-.L22,.L91-.L22
+	.half	2
+	.byte	144,36
+	.word	.L93-.L22,.L94-.L22
+	.half	2
+	.byte	144,36
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rtIsInfF')
+	.sect	'.debug_loc'
+.L23:
+	.word	-1,.L24,0,.L77-.L24
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L79:
+	.word	-1,.L24,0,.L77-.L24
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rtIsNaN')
+	.sect	'.debug_loc'
+.L83:
+	.word	0,0
+.L82:
+	.word	-1,.L26,.L96-.L26,.L10-.L26
+	.half	1
+	.byte	82
+	.word	.L97-.L26,.L80-.L26
+	.half	1
+	.byte	82
+	.word	0,0
+.L25:
+	.word	-1,.L26,0,.L80-.L26
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L85:
+	.word	-1,.L26,0,.L95-.L26
+	.half	2
+	.byte	144,34
+	.word	.L10-.L26,.L80-.L26
+	.half	2
+	.byte	144,34
+	.word	0,0
+.L81:
+	.word	-1,.L26,0,.L95-.L26
+	.half	2
+	.byte	144,34
+	.word	.L10-.L26,.L80-.L26
+	.half	2
+	.byte	144,34
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rtIsNaNF')
+	.sect	'.debug_loc'
+.L27:
+	.word	-1,.L28,0,.L86-.L28
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L89:
+	.word	-1,.L28,0,.L86-.L28
+	.half	1
+	.byte	84
+	.word	0,0
+.L87:
+	.word	-1,.L28,0,.L86-.L28
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('rt_InitInfAndNaN')
+	.sect	'.debug_loc'
+.L72:
+	.word	-1,.L20,0,.L90-.L20
+	.half	1
+	.byte	84
+	.word	0,0
+.L19:
+	.word	-1,.L20,0,.L70-.L20
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L161:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('rt_InitInfAndNaN')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L161,.L20,.L70-.L20
+	.sdecl	'.debug_frame',debug,cluster('rtIsInf')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L161,.L22,.L74-.L22
+	.sdecl	'.debug_frame',debug,cluster('rtIsInfF')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L161,.L24,.L77-.L24
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('rtIsNaN')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L161,.L26,.L80-.L26
+	.sdecl	'.debug_frame',debug,cluster('rtIsNaNF')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L161,.L28,.L86-.L28
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	; Module end

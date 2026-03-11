@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TrafficSimulatorViewModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="2022.3.0.0" RunDuringSimulation="false" SynchronizeVehicleSignalLightsFromSimulationToPrescan="false" HasLegacyCoordinateSystem="false" ExperimentFileName="" AdditionalFileName="">
+  <EgoVehicle UniqueID="0" Category="CAR" EnableTurnIndicatorSynchronization="false" />
+  <PreScanVehicles>
+    <Vehicle UniqueID="189" Category="CAR" EnableTurnIndicatorSynchronization="false" />
+    <Vehicle UniqueID="192" Category="CAR" EnableTurnIndicatorSynchronization="false" />
+  </PreScanVehicles>
+  <ExternallyControlledVehicles />
+  <Origin X="0" Y="0" />
+  <TrafficLightMapping />
+  <ObjectPoolAssignments />
+</TrafficSimulatorViewModel>

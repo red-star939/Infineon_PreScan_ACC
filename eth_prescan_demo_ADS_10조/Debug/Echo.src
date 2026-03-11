@@ -1,0 +1,4587 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f C:\\Users\\Public\\Documents\\ESTsoft\\CreatorTemp\\cc18452a --dep-file=Echo.d -c99 --fp-model=1cFLNRSTZ -D__CPU__=tc38x -D__CPU_TC38X__ --core=tc1.6.2 -D__CPU__=tc38x -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Geth/Eth -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\Phy_Rtl8211f -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\port\\\\include -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet -IC:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\UART -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Platform/Tricore/Compilers -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Ssw/TC38A -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Dtm_PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Platform -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Mtu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/If/Ccu6If -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Smu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Comm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Math -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Platform/Tricore -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5/Psi5 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Port/Io -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Fce/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi/SpiMaster -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Hssl/Hssl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dts/Dts -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Smu/Smu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/Icu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/TPwm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Scu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Evadc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Convctrl/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Can/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/If -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gpt12/IncrEnc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Edsadc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tim/In -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dts -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Src -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Flash/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Pwm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Mtu/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Fce/Crc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tim/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Sent/Sent -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dma/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dma -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Edsadc/Edsadc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Dtm_PwmHl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Lib/InternalMux -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Can/Can -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Sfr -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Lib/DataHandling -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Impl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Sfr/TC38A -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Evadc/Adc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Bsp -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/General -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Can -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Sfr/TC38A/_Reg -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Trig -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5s -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tim -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Configurations -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/TimerWithTrigger -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Pms/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Scu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_Lib -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Stm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dma/Dma -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Geth/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Eray/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Msc/Msc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Src/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu/Trap -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom/Iom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Spi -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Port -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Flash -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Hssl/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/I2c/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Lin -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/SysSe/Time -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/_PinMap -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Eray/Eray -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Pms -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Port/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gpt12/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Sent -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Hssl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/PwmBc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Eray -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Stm/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Asclin/Asc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Geth -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Qspi/SpiSlave -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Msc/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Stm/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Ssw -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/StdIf -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Msc -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Sent/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Timer -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/I2c -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Cpu/Irq -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5s/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Configurations/Debug -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Dts/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Service/CpuGeneric/_Utilities -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/Infra/Ssw/TC38A/Tricore -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Pwm -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Fce -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Evadc/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Gpt12 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Psi5s/Psi5s -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Edsadc/Std -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6 -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/I2c/I2c -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Iom/Driver -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Smu -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Convctrl -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A -IC:/Users/user/AURIX-v1.10.10-workspace/TCP/Libraries/iLLD/TC38A/Tricore/Ccu6/PwmHl -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Echo.src ../Echo.c"
+	.compiler_name		"ctc"
+	;source	'../Echo.c'
+
+	
+$TC162
+	
+	.sdecl	'.text.Echo.echoInit',code,cluster('echoInit')
+	.sect	'.text.Echo.echoInit'
+	.align	2
+	
+	.global	echoInit
+; Function echoInit
+.L67:
+echoInit:	.type	func
+	movh.a	a15,#@his(g_echoPcb)
+	lea	a15,[a15]@los(g_echoPcb)
+.L383:
+	call	tcp_new
+.L384:
+	st.a	[a15],a2
+.L385:
+	movh.a	a15,#@his(g_echoPcb)
+	lea	a15,[a15]@los(g_echoPcb)
+	ld.w	d15,[a15]
+.L386:
+	jeq	d15,#0,.L2
+.L171:
+	movh.a	a15,#@his(g_echoPcb)
+	lea	a15,[a15]@los(g_echoPcb)
+	ld.a	a4,[a15]
+.L387:
+	movh.a	a5,#@his(ip_addr_any)
+	lea	a5,[a5]@los(ip_addr_any)
+.L388:
+	mov	d4,#80
+	call	tcp_bind
+.L252:
+	jne	d2,#0,.L3
+.L389:
+	movh.a	a15,#@his(g_echoPcb)
+	lea	a15,[a15]@los(g_echoPcb)
+.L390:
+	movh.a	a2,#@his(g_echoPcb)
+	lea	a2,[a2]@los(g_echoPcb)
+	ld.a	a4,[a2]
+	mov	d4,#255
+	call	tcp_listen_with_backlog
+.L253:
+	st.a	[a15],a2
+.L391:
+	movh.a	a15,#@his(g_echoPcb)
+	lea	a15,[a15]@los(g_echoPcb)
+	ld.a	a4,[a15]
+.L392:
+	movh.a	a5,#@his(echoAccept)
+	lea	a5,[a5]@los(echoAccept)
+	call	tcp_accept
+.L393:
+	j	.L4
+.L3:
+.L5:
+	mov	d15,#1
+	jeq	d15,#0,.L6
+	mov	d15,#1
+	jeq	d15,#0,.L7
+	mov	d15,#1
+	jeq	d15,#0,.L8
+	movh.a	a4,#@his(.1.str)
+	lea	a4,[a4]@los(.1.str)
+	call	Ifx_Lwip_printf
+.L254:
+	mov	d15,#0
+	jeq	d15,#0,.L9
+	j	.L10
+.L11:
+.L10:
+	j	.L11
+.L9:
+.L8:
+.L7:
+.L6:
+.L4:
+	j	.L12
+.L2:
+.L13:
+	mov	d15,#1
+	jeq	d15,#0,.L14
+	mov	d15,#1
+	jeq	d15,#0,.L15
+	mov	d15,#1
+	jeq	d15,#0,.L16
+	movh.a	a4,#@his(.2.str)
+	lea	a4,[a4]@los(.2.str)
+	call	Ifx_Lwip_printf
+	mov	d15,#0
+	jeq	d15,#0,.L17
+	j	.L18
+.L19:
+.L18:
+	j	.L19
+.L17:
+.L16:
+.L15:
+.L14:
+.L12:
+	ret
+.L168:
+	
+__echoInit_function_end:
+	.size	echoInit,__echoInit_function_end-echoInit
+.L94:
+	; End of function
+	
+	.sdecl	'.text.Echo.tmp_connected_fn',code,cluster('tmp_connected_fn')
+	.sect	'.text.Echo.tmp_connected_fn'
+	.align	2
+	
+	.global	tmp_connected_fn
+; Function tmp_connected_fn
+.L69:
+tmp_connected_fn:	.type	func
+	mov	d2,#0
+.L565:
+	j	.L20
+.L20:
+	ret
+.L235:
+	
+__tmp_connected_fn_function_end:
+	.size	tmp_connected_fn,__tmp_connected_fn_function_end-tmp_connected_fn
+.L139:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoAccept',code,cluster('echoAccept')
+	.sect	'.text.Echo.echoAccept'
+	.align	2
+	
+	.global	echoAccept
+; Function echoAccept
+.L71:
+echoAccept:	.type	func
+	mov.aa	a12,a5
+.L180:
+	mov	d4,#88
+.L256:
+	call	mem_malloc
+.L255:
+	mov.aa	a15,a2
+.L258:
+	jz.a	a15,.L21
+.L398:
+	movh.a	a2,#@his(g_tcpAccepted)
+.L257:
+	lea	a2,[a2]@los(g_tcpAccepted)
+	movh.a	a4,#@his(g_tcpAccepted)
+	lea	a4,[a4]@los(g_tcpAccepted)
+	ld.w	d15,[a4]
+.L399:
+	add	d15,#1
+	st.w	[a2],d15
+.L400:
+	mov	d15,#1
+.L401:
+	st.b	[a15],d15
+.L402:
+	st.a	[a15]4,a12
+.L403:
+	mov.a	a2,#0
+.L404:
+	st.a	[a15]8,a2
+.L405:
+	lea	a4,[a15]12
+.L406:
+	mov	d4,#0
+.L407:
+	mov	d5,#40
+	call	memset
+.L408:
+	lea	a4,[a15]52
+.L409:
+	mov	d4,#0
+.L410:
+	mov	d5,#32
+	call	memset
+.L411:
+	mov	d15,#0
+.L412:
+	st.h	[a15]84,d15
+.L413:
+	mov.aa	a4,a12
+.L259:
+	mov.aa	a5,a15
+.L261:
+	call	tcp_arg
+.L260:
+	movh.a	a5,#@his(echoRecv)
+	lea	a5,[a5]@los(echoRecv)
+	mov.aa	a4,a12
+.L262:
+	call	tcp_recv
+.L263:
+	movh.a	a5,#@his(echoSent)
+	lea	a5,[a5]@los(echoSent)
+	mov.aa	a4,a12
+.L264:
+	call	tcp_sent
+.L265:
+	movh.a	a5,#@his(echoError)
+	lea	a5,[a5]@los(echoError)
+	mov.aa	a4,a12
+.L266:
+	call	tcp_err
+.L267:
+	movh.a	a5,#@his(echoPoll)
+	lea	a5,[a5]@los(echoPoll)
+.L414:
+	mov	d4,#0
+	mov.aa	a4,a12
+.L268:
+	call	tcp_poll
+.L269:
+	mov	d2,#0
+.L270:
+	j	.L22
+.L21:
+	mov	d2,#-1
+.L22:
+	j	.L23
+.L23:
+	ret
+.L174:
+	
+__echoAccept_function_end:
+	.size	echoAccept,__echoAccept_function_end-echoAccept
+.L99:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoRecv',code,cluster('echoRecv')
+	.sect	'.text.Echo.echoRecv'
+	.align	2
+	
+	.global	echoRecv
+; Function echoRecv
+.L73:
+echoRecv:	.type	func
+	mov.aa	a15,a4
+.L274:
+	mov.aa	a12,a5
+.L275:
+	mov.aa	a13,a6
+.L276:
+	mov	d15,d4
+.L277:
+	movh.a	a2,#@his(g_recvCalled)
+	lea	a2,[a2]@los(g_recvCalled)
+	movh.a	a4,#@his(g_recvCalled)
+.L271:
+	lea	a4,[a4]@los(g_recvCalled)
+	ld.w	d0,[a4]
+.L419:
+	add	d0,#1
+	st.w	[a2],d0
+.L190:
+	jnz.a	a13,.L24
+.L420:
+	mov	d15,#3
+.L278:
+	st.b	[a15],d15
+.L421:
+	ld.w	d15,[a15]8
+.L422:
+	jne	d15,#0,.L25
+.L423:
+	mov.aa	a4,a12
+.L273:
+	mov.aa	a5,a15
+.L279:
+	call	echoClose
+.L272:
+	j	.L26
+.L25:
+	mov.aa	a4,a12
+.L281:
+	mov.aa	a5,a15
+.L282:
+	call	echoUnpack
+.L280:
+	mov.aa	a4,a12
+.L283:
+	mov.aa	a5,a15
+.L284:
+	call	echoSend
+.L26:
+	mov	d15,#0
+.L285:
+	j	.L27
+.L24:
+	jeq	d15,#0,.L28
+.L424:
+	jz.a	a13,.L29
+.L425:
+	mov.a	a2,#0
+.L426:
+	st.a	[a15]8,a2
+.L427:
+	mov.aa	a4,a13
+.L287:
+	call	pbuf_free
+.L29:
+	j	.L30
+.L28:
+	ld.bu	d15,[a15]
+.L286:
+	jne	d15,#1,.L31
+.L428:
+	mov	d15,#2
+.L429:
+	st.b	[a15],d15
+.L430:
+	st.a	[a15]8,a13
+.L431:
+	mov.aa	a4,a12
+.L289:
+	mov.aa	a5,a15
+.L290:
+	call	echoUnpack
+.L288:
+	mov.aa	a4,a12
+.L291:
+	mov.aa	a5,a15
+.L293:
+	call	echoSend
+.L292:
+	mov	d15,#0
+.L294:
+	j	.L32
+.L31:
+	ld.bu	d15,[a15]
+.L432:
+	jne	d15,#2,.L33
+.L433:
+	ld.w	d15,[a15]8
+.L434:
+	jne	d15,#0,.L34
+.L435:
+	st.a	[a15]8,a13
+.L436:
+	mov.aa	a4,a12
+.L296:
+	mov.aa	a5,a15
+.L297:
+	call	echoUnpack
+.L295:
+	mov.aa	a4,a12
+.L298:
+	mov.aa	a5,a15
+.L300:
+	call	echoSend
+.L299:
+	j	.L35
+.L34:
+	ld.a	a4,[a15]8
+.L302:
+	mov.aa	a5,a13
+.L301:
+	call	pbuf_chain
+.L35:
+	mov	d15,#0
+.L303:
+	j	.L36
+.L33:
+	ld.hu	d4,[a13]8
+.L304:
+	mov.aa	a4,a12
+.L306:
+	call	tcp_recved
+.L305:
+	mov.a	a2,#0
+.L437:
+	st.a	[a15]8,a2
+.L438:
+	mov.aa	a4,a13
+.L307:
+	call	pbuf_free
+.L308:
+	mov	d15,#0
+.L36:
+.L32:
+.L30:
+.L27:
+	mov	d2,d15
+.L309:
+	j	.L37
+.L37:
+	ret
+.L184:
+	
+__echoRecv_function_end:
+	.size	echoRecv,__echoRecv_function_end-echoRecv
+.L104:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoError',code,cluster('echoError')
+	.sect	'.text.Echo.echoError'
+	.align	2
+	
+	.global	echoError
+; Function echoError
+.L75:
+echoError:	.type	func
+	jz.a	a4,.L38
+.L443:
+	call	mem_free
+.L38:
+	ret
+.L194:
+	
+__echoError_function_end:
+	.size	echoError,__echoError_function_end-echoError
+.L109:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoPoll',code,cluster('echoPoll')
+	.sect	'.text.Echo.echoPoll'
+	.align	2
+	
+	.global	echoPoll
+; Function echoPoll
+.L77:
+echoPoll:	.type	func
+	mov.aa	a15,a4
+.L311:
+	mov.aa	a12,a5
+.L312:
+	jz.a	a15,.L39
+.L448:
+	ld.w	d15,[a15]8
+.L449:
+	jne	d15,#0,.L40
+.L450:
+	ld.hu	d15,[a15]84
+.L451:
+	jeq	d15,#0,.L41
+.L40:
+	mov.aa	a4,a12
+.L310:
+	mov.aa	a5,a15
+.L314:
+	call	echoUnpack
+.L313:
+	mov.aa	a4,a12
+.L315:
+	mov.aa	a5,a15
+.L317:
+	call	echoSend
+.L316:
+	j	.L42
+.L41:
+	ld.bu	d15,[a15]
+.L452:
+	jne	d15,#3,.L43
+.L453:
+	mov.aa	a4,a12
+.L318:
+	mov.aa	a5,a15
+.L319:
+	call	echoClose
+.L43:
+.L42:
+	mov	d2,#0
+.L320:
+	j	.L44
+.L39:
+	mov.aa	a4,a12
+.L321:
+	call	tcp_abort
+.L322:
+	mov	d2,#-13
+.L44:
+	j	.L45
+.L45:
+	ret
+.L198:
+	
+__echoPoll_function_end:
+	.size	echoPoll,__echoPoll_function_end-echoPoll
+.L114:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoSent',code,cluster('echoSent')
+	.sect	'.text.Echo.echoSent'
+	.align	2
+	
+	.global	echoSent
+; Function echoSent
+.L79:
+echoSent:	.type	func
+	mov.aa	a15,a4
+.L325:
+	mov.aa	a12,a5
+.L208:
+	ld.w	d15,[a15]8
+.L458:
+	jeq	d15,#0,.L46
+.L459:
+	mov.aa	a4,a12
+.L323:
+	mov.aa	a5,a15
+.L326:
+	call	echoUnpack
+.L324:
+	mov.aa	a4,a12
+.L327:
+	mov.aa	a5,a15
+.L329:
+	call	echoSend
+.L328:
+	j	.L47
+.L46:
+	ld.bu	d15,[a15]
+.L460:
+	jne	d15,#3,.L48
+.L461:
+	mov.aa	a4,a12
+.L330:
+	mov.aa	a5,a15
+.L331:
+	call	echoClose
+.L48:
+.L47:
+	mov	d2,#0
+.L462:
+	j	.L49
+.L49:
+	ret
+.L203:
+	
+__echoSent_function_end:
+	.size	echoSent,__echoSent_function_end-echoSent
+.L119:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoSend',code,cluster('echoSend')
+	.sect	'.text.Echo.echoSend'
+	.align	2
+	
+	.global	echoSend
+; Function echoSend
+.L81:
+echoSend:	.type	func
+	mov.aa	a15,a5
+.L334:
+	mov	d8,#0
+.L335:
+	ld.hu	d15,[a15]84
+.L467:
+	jne	d15,#0,.L50
+.L468:
+	j	.L51
+.L50:
+	ld.hu	d15,[a15]84
+.L469:
+	jge.u	d15,#5,.L52
+.L470:
+	j	.L53
+.L52:
+	lea	a5,[a15]52
+.L332:
+	mov	d4,#32
+.L471:
+	mov	d5,#1
+	call	tcp_write
+.L333:
+	or	d8,d2
+.L472:
+	jne	d8,#0,.L54
+.L473:
+	mov	d15,#0
+.L474:
+	st.h	[a15]84,d15
+.L54:
+.L53:
+.L51:
+	ret
+.L210:
+	
+__echoSend_function_end:
+	.size	echoSend,__echoSend_function_end-echoSend
+.L124:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoUnpack',code,cluster('echoUnpack')
+	.sect	'.text.Echo.echoUnpack'
+	.align	2
+	
+	.global	echoUnpack
+; Function echoUnpack
+.L83:
+echoUnpack:	.type	func
+	mov.aa	a12,a4
+.L337:
+	mov.aa	a15,a5
+.L338:
+	movh.a	a2,#@his(g_unpackCalled)
+	lea	a2,[a2]@los(g_unpackCalled)
+	movh.a	a4,#@his(g_unpackCalled)
+.L336:
+	lea	a4,[a4]@los(g_unpackCalled)
+	ld.w	d15,[a4]
+.L479:
+	add	d15,#1
+	st.w	[a2],d15
+.L480:
+	j	.L55
+.L56:
+	movh.a	a2,#@his(g_whileEntered)
+	lea	a2,[a2]@los(g_whileEntered)
+	movh.a	a4,#@his(g_whileEntered)
+	lea	a4,[a4]@los(g_whileEntered)
+	ld.w	d15,[a4]
+.L481:
+	add	d15,#1
+	st.w	[a2],d15
+.L482:
+	ld.a	a13,[a15]8
+.L339:
+	movh.a	a2,#@his(g_nextFreePos)
+	lea	a2,[a2]@los(g_nextFreePos)
+.L483:
+	ld.hu	d15,[a15]84
+.L484:
+	st.h	[a2],d15
+.L485:
+	movh.a	a2,#@his(g_ptrLen)
+	lea	a2,[a2]@los(g_ptrLen)
+.L486:
+	ld.hu	d15,[a13]10
+.L487:
+	st.h	[a2],d15
+.L488:
+	movh.a	a2,#@his(g_floatCount)
+	lea	a2,[a2]@los(g_floatCount)
+.L489:
+	ld.hu	d0,[a13]10
+.L490:
+	mov	d15,#8
+.L491:
+	div.u	e0,d0,d15
+.L492:
+	st.h	[a2],d0
+.L493:
+	movh.a	a2,#@his(g_totalWouldBe)
+	lea	a2,[a2]@los(g_totalWouldBe)
+.L494:
+	movh.a	a4,#@his(g_nextFreePos)
+	lea	a4,[a4]@los(g_nextFreePos)
+	ld.hu	d15,[a4]0
+.L495:
+	movh.a	a4,#@his(g_floatCount)
+	lea	a4,[a4]@los(g_floatCount)
+	ld.hu	d0,[a4]0
+.L496:
+	add	d15,d0
+.L497:
+	st.h	[a2],d15
+.L220:
+	ld.a	a14,[a13]4
+.L340:
+	ld.hu	d0,[a13]10
+.L498:
+	mov	d15,#8
+.L499:
+	div.u	e8,d0,d15
+.L341:
+	mov	d10,#0
+.L343:
+	j	.L57
+.L58:
+	ld.hu	d15,[a15]84
+.L500:
+	rsub	d15,d15,#5
+	extr.u	d0,d15,#0,#16
+.L345:
+	sub	d15,d8,d10
+	extr.u	d11,d15,#0,#16
+.L347:
+	jge.u	d11,d0,.L59
+.L501:
+	j	.L60
+.L59:
+	mov	d11,d0
+.L60:
+	jlt.u	d11,#1,.L61
+.L502:
+	movh.a	a2,#@his(g_ifConditionOK)
+	lea	a2,[a2]@los(g_ifConditionOK)
+	movh.a	a4,#@his(g_ifConditionOK)
+	lea	a4,[a4]@los(g_ifConditionOK)
+	ld.w	d0,[a4]
+.L346:
+	add	d0,#1
+	st.w	[a2],d0
+.L503:
+	ld.hu	d0,[a15]84
+.L504:
+	mul	d15,d0,#8
+	addsc.a	a2,a15,d15,#0
+	lea	a4,[a2]12
+.L505:
+	mul	d15,d10,#8
+	addsc.a	a5,a14,d15,#0
+.L506:
+	mul	d4,d11,#8
+	call	memcpy
+.L507:
+	ld.hu	d15,[a15]84
+.L508:
+	add	d15,d11
+	st.h	[a15]84,d15
+.L509:
+	add	d10,d11
+.L344:
+	extr.u	d10,d10,#0,#16
+.L348:
+	movh.a	a2,#@his(g_dataReceived)
+	lea	a2,[a2]@los(g_dataReceived)
+	movh.a	a4,#@his(g_dataReceived)
+	lea	a4,[a4]@los(g_dataReceived)
+	ld.w	d15,[a4]
+.L510:
+	add	d15,#1
+	st.w	[a2],d15
+.L511:
+	movh.a	a2,#@his(g_lastPos)
+	lea	a2,[a2]@los(g_lastPos)
+.L512:
+	ld.hu	d15,[a15]84
+.L513:
+	st.h	[a2],d15
+.L514:
+	ld.hu	d15,[a15]84
+.L515:
+	jne	d15,#5,.L62
+.L516:
+	movh.a	a2,#@his(g_mpcExecuted)
+	lea	a2,[a2]@los(g_mpcExecuted)
+	movh.a	a4,#@his(g_mpcExecuted)
+	lea	a4,[a4]@los(g_mpcExecuted)
+	ld.w	d15,[a4]
+.L517:
+	add	d15,#1
+	st.w	[a2],d15
+.L518:
+	movh.a	a2,#@his(MPC_sub_U)
+	lea	a2,[a2]@los(MPC_sub_U)
+.L519:
+	ld.d	e0,[a15]12
+.L520:
+	st.d	[a2]0,e0
+.L521:
+	movh.a	a2,#@his(MPC_sub_U)
+	lea	a2,[a2]@los(MPC_sub_U)
+.L522:
+	ld.d	e0,[a15]20
+.L523:
+	st.d	[a2]8,e0
+.L524:
+	movh.a	a2,#@his(MPC_sub_U)
+	lea	a2,[a2]@los(MPC_sub_U)
+.L525:
+	ld.d	e0,[a15]28
+.L526:
+	st.d	[a2]16,e0
+.L527:
+	movh.a	a2,#@his(MPC_sub_U)
+	lea	a2,[a2]@los(MPC_sub_U)
+.L528:
+	ld.d	e0,[a15]36
+.L529:
+	st.d	[a2]24,e0
+.L530:
+	movh.a	a2,#@his(MPC_sub_U)
+	lea	a2,[a2]@los(MPC_sub_U)
+.L531:
+	ld.d	e0,[a15]44
+.L532:
+	st.d	[a2]32,e0
+.L533:
+	call	MPC_sub_step
+.L534:
+	movh.a	a2,#@his(MPC_sub_Y)
+	lea	a2,[a2]@los(MPC_sub_Y)
+.L535:
+	ld.d	e0,[a2]0
+.L536:
+	st.d	[a15]52,e0
+.L537:
+	movh.a	a2,#@his(MPC_sub_Y)
+	lea	a2,[a2]@los(MPC_sub_Y)
+.L538:
+	ld.d	e0,[a2]8
+.L539:
+	st.d	[a15]60,e0
+.L540:
+	movh.a	a2,#@his(MPC_sub_Y)
+	lea	a2,[a2]@los(MPC_sub_Y)
+.L541:
+	ld.d	e0,[a2]16
+.L542:
+	st.d	[a15]68,e0
+.L543:
+	movh.a	a2,#@his(MPC_sub_Y)
+	lea	a2,[a2]@los(MPC_sub_Y)
+.L544:
+	ld.d	e0,[a2]24
+.L545:
+	st.d	[a15]76,e0
+.L546:
+	mov.aa	a4,a12
+.L349:
+	mov.aa	a5,a15
+.L351:
+	call	echoSend
+.L350:
+	mov	d15,#0
+.L547:
+	st.h	[a15]84,d15
+.L62:
+.L61:
+.L57:
+	jlt.u	d10,d8,.L58
+.L228:
+	ld.hu	d8,[a13]10
+.L342:
+	ld.a	a2,[a13]
+.L548:
+	st.a	[a15]8,a2
+.L549:
+	ld.w	d15,[a15]8
+.L550:
+	jeq	d15,#0,.L63
+.L551:
+	ld.a	a4,[a15]8
+	call	pbuf_ref
+.L63:
+.L64:
+	mov.aa	a4,a13
+.L352:
+	call	pbuf_free
+.L353:
+	jeq	d2,#0,.L64
+.L552:
+	mov.aa	a4,a12
+.L354:
+	mov	d4,d8
+.L355:
+	call	tcp_recved
+.L55:
+	ld.w	d15,[a15]8
+.L553:
+	jne	d15,#0,.L56
+.L554:
+	ret
+.L216:
+	
+__echoUnpack_function_end:
+	.size	echoUnpack,__echoUnpack_function_end-echoUnpack
+.L129:
+	; End of function
+	
+	.sdecl	'.text.Echo.echoClose',code,cluster('echoClose')
+	.sect	'.text.Echo.echoClose'
+	.align	2
+	
+	.global	echoClose
+; Function echoClose
+.L85:
+echoClose:	.type	func
+	mov.aa	a15,a4
+.L358:
+	mov.aa	a12,a5
+.L359:
+	mov.a	a5,#0
+.L356:
+	mov.aa	a4,a15
+	call	tcp_arg
+.L357:
+	mov.a	a5,#0
+	mov.aa	a4,a15
+.L360:
+	call	tcp_sent
+.L361:
+	mov.a	a5,#0
+	mov.aa	a4,a15
+.L362:
+	call	tcp_recv
+.L363:
+	mov.a	a5,#0
+	mov.aa	a4,a15
+.L364:
+	call	tcp_err
+.L365:
+	mov.a	a5,#0
+.L559:
+	mov	d4,#0
+	mov.aa	a4,a15
+.L366:
+	call	tcp_poll
+.L367:
+	jz.a	a12,.L65
+.L560:
+	mov.aa	a4,a12
+.L368:
+	call	mem_free
+.L65:
+	mov.aa	a4,a15
+.L369:
+	call	tcp_close
+.L370:
+	ret
+.L232:
+	
+__echoClose_function_end:
+	.size	echoClose,__echoClose_function_end-echoClose
+.L134:
+	; End of function
+	
+	.sdecl	'.bss.Echo.g_echoPcb',data,cluster('g_echoPcb')
+	.sect	'.bss.Echo.g_echoPcb'
+	.global	g_echoPcb
+	.align	4
+g_echoPcb:	.type	object
+	.size	g_echoPcb,4
+	.space	4
+	.sdecl	'.data.Echo.g_debugSession',data,cluster('g_debugSession')
+	.sect	'.data.Echo.g_debugSession'
+	.global	g_debugSession
+	.align	4
+g_debugSession:	.type	object
+	.size	g_debugSession,4
+	.space	4
+	.sdecl	'.data.Echo.g_tcpAccepted',data,cluster('g_tcpAccepted')
+	.sect	'.data.Echo.g_tcpAccepted'
+	.global	g_tcpAccepted
+	.align	2
+g_tcpAccepted:	.type	object
+	.size	g_tcpAccepted,4
+	.space	4
+	.sdecl	'.data.Echo.g_recvCalled',data,cluster('g_recvCalled')
+	.sect	'.data.Echo.g_recvCalled'
+	.global	g_recvCalled
+	.align	2
+g_recvCalled:	.type	object
+	.size	g_recvCalled,4
+	.space	4
+	.sdecl	'.data.Echo.g_unpackCalled',data,cluster('g_unpackCalled')
+	.sect	'.data.Echo.g_unpackCalled'
+	.global	g_unpackCalled
+	.align	2
+g_unpackCalled:	.type	object
+	.size	g_unpackCalled,4
+	.space	4
+	.sdecl	'.data.Echo.g_whileEntered',data,cluster('g_whileEntered')
+	.sect	'.data.Echo.g_whileEntered'
+	.global	g_whileEntered
+	.align	2
+g_whileEntered:	.type	object
+	.size	g_whileEntered,4
+	.space	4
+	.sdecl	'.data.Echo.g_ifConditionOK',data,cluster('g_ifConditionOK')
+	.sect	'.data.Echo.g_ifConditionOK'
+	.global	g_ifConditionOK
+	.align	2
+g_ifConditionOK:	.type	object
+	.size	g_ifConditionOK,4
+	.space	4
+	.sdecl	'.data.Echo.g_dataReceived',data,cluster('g_dataReceived')
+	.sect	'.data.Echo.g_dataReceived'
+	.global	g_dataReceived
+	.align	2
+g_dataReceived:	.type	object
+	.size	g_dataReceived,4
+	.space	4
+	.sdecl	'.data.Echo.g_mpcExecuted',data,cluster('g_mpcExecuted')
+	.sect	'.data.Echo.g_mpcExecuted'
+	.global	g_mpcExecuted
+	.align	2
+g_mpcExecuted:	.type	object
+	.size	g_mpcExecuted,4
+	.space	4
+	.sdecl	'.data.Echo.g_lastPos',data,cluster('g_lastPos')
+	.sect	'.data.Echo.g_lastPos'
+	.global	g_lastPos
+	.align	2
+g_lastPos:	.type	object
+	.size	g_lastPos,2
+	.space	2
+	.sdecl	'.data.Echo.g_nextFreePos',data,cluster('g_nextFreePos')
+	.sect	'.data.Echo.g_nextFreePos'
+	.global	g_nextFreePos
+	.align	2
+g_nextFreePos:	.type	object
+	.size	g_nextFreePos,2
+	.space	2
+	.sdecl	'.data.Echo.g_ptrLen',data,cluster('g_ptrLen')
+	.sect	'.data.Echo.g_ptrLen'
+	.global	g_ptrLen
+	.align	2
+g_ptrLen:	.type	object
+	.size	g_ptrLen,2
+	.space	2
+	.sdecl	'.data.Echo.g_floatCount',data,cluster('g_floatCount')
+	.sect	'.data.Echo.g_floatCount'
+	.global	g_floatCount
+	.align	2
+g_floatCount:	.type	object
+	.size	g_floatCount,2
+	.space	2
+	.sdecl	'.data.Echo.g_totalWouldBe',data,cluster('g_totalWouldBe')
+	.sect	'.data.Echo.g_totalWouldBe'
+	.global	g_totalWouldBe
+	.align	2
+g_totalWouldBe:	.type	object
+	.size	g_totalWouldBe,2
+	.space	2
+	.sdecl	'.rodata.Echo..1.str',data,rom
+	.sect	'.rodata.Echo..1.str'
+.1.str:	.type	object
+	.size	.1.str,49
+	.byte	69,99,104,111,58,32,117,110
+	.byte	97,98,108,101,32,116,111,32
+	.byte	98,105,110,100,32,116,111,32
+	.byte	97,110,121,32,97,100,100,114
+	.byte	101,115,115,32,111,110,32,112
+	.byte	111,114,116,32,56,48,46,10
+	.space	1
+	.sdecl	'.rodata.Echo..2.str',data,rom
+	.sect	'.rodata.Echo..2.str'
+.2.str:	.type	object
+	.size	.2.str,45
+	.byte	69,99,104,111,58,32,117,110
+	.byte	97,98,108,101,32,116,111,32
+	.byte	99,114,101,97,116,101,32,97
+	.byte	32,84,67,80,32,99,111,110
+	.byte	116,114,111,108,32,98,108,111
+	.byte	99,107,46,10
+	.space	1
+	.calls	'__INDIRECT__','echoAccept'
+	.calls	'__INDIRECT__','echoRecv'
+	.calls	'__INDIRECT__','echoError'
+	.calls	'__INDIRECT__','echoPoll'
+	.calls	'__INDIRECT__','echoSent'
+	.calls	'echoInit','tcp_new'
+	.calls	'echoInit','tcp_bind'
+	.calls	'echoInit','tcp_listen_with_backlog'
+	.calls	'echoInit','tcp_accept'
+	.calls	'echoInit','Ifx_Lwip_printf'
+	.calls	'echoAccept','mem_malloc'
+	.calls	'echoAccept','memset'
+	.calls	'echoAccept','tcp_arg'
+	.calls	'echoAccept','tcp_recv'
+	.calls	'echoAccept','tcp_sent'
+	.calls	'echoAccept','tcp_err'
+	.calls	'echoAccept','tcp_poll'
+	.calls	'echoRecv','echoClose'
+	.calls	'echoRecv','echoUnpack'
+	.calls	'echoRecv','echoSend'
+	.calls	'echoRecv','pbuf_free'
+	.calls	'echoRecv','pbuf_chain'
+	.calls	'echoRecv','tcp_recved'
+	.calls	'echoError','mem_free'
+	.calls	'echoPoll','echoUnpack'
+	.calls	'echoPoll','echoSend'
+	.calls	'echoPoll','echoClose'
+	.calls	'echoPoll','tcp_abort'
+	.calls	'echoSent','echoUnpack'
+	.calls	'echoSent','echoSend'
+	.calls	'echoSent','echoClose'
+	.calls	'echoSend','tcp_write'
+	.calls	'echoUnpack','memcpy'
+	.calls	'echoUnpack','MPC_sub_step'
+	.calls	'echoUnpack','echoSend'
+	.calls	'echoUnpack','pbuf_ref'
+	.calls	'echoUnpack','pbuf_free'
+	.calls	'echoUnpack','tcp_recved'
+	.calls	'echoClose','tcp_arg'
+	.calls	'echoClose','tcp_sent'
+	.calls	'echoClose','tcp_recv'
+	.calls	'echoClose','tcp_err'
+	.calls	'echoClose','tcp_poll'
+	.calls	'echoClose','mem_free'
+	.calls	'echoClose','tcp_close'
+	.calls	'echoInit','',0
+	.calls	'tmp_connected_fn','',0
+	.calls	'echoAccept','',0
+	.calls	'echoRecv','',0
+	.calls	'echoError','',0
+	.calls	'echoPoll','',0
+	.calls	'echoSent','',0
+	.calls	'echoSend','',0
+	.calls	'echoUnpack','',0
+	.extern	memcpy
+	.extern	memset
+	.extern	Ifx_Lwip_printf
+	.extern	mem_malloc
+	.extern	mem_free
+	.extern	pbuf_ref
+	.extern	pbuf_free
+	.extern	pbuf_chain
+	.extern	ip_addr_any
+	.extern	tcp_new
+	.extern	tcp_arg
+	.extern	tcp_recv
+	.extern	tcp_sent
+	.extern	tcp_err
+	.extern	tcp_accept
+	.extern	tcp_poll
+	.extern	tcp_recved
+	.extern	tcp_bind
+	.extern	tcp_listen_with_backlog
+	.extern	tcp_abort
+	.extern	tcp_close
+	.extern	tcp_write
+	.extern	MPC_sub_U
+	.extern	MPC_sub_Y
+	.extern	MPC_sub_step
+	.extern	__INDIRECT__
+	.calls	'echoClose','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L87:
+	.word	8689
+	.half	3
+	.word	.L88
+	.byte	4
+.L86:
+	.byte	1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L89
+.L169:
+	.byte	2
+	.byte	'int',0,4,5
+.L172:
+	.byte	2
+	.byte	'char',0,1,6,3
+	.byte	'void',0
+.L175:
+	.byte	4
+	.word	170
+	.byte	5
+	.word	176
+	.byte	6
+	.word	170
+	.byte	4
+	.word	186
+	.byte	5
+	.word	191
+	.byte	2
+	.byte	'unsigned int',0,4,7,7
+	.byte	'memcpy',0,1,53,17
+	.word	176
+	.byte	1,1,1,1,8,1,53,33
+	.word	181
+	.byte	8,1,53,56
+	.word	196
+	.byte	8,1,53,68
+	.word	201
+	.byte	0,7
+	.byte	'memset',0,1,56,17
+	.word	176
+	.byte	1,1,1,1,8,1,56,33
+	.word	176
+	.byte	8,1,56,36
+	.word	155
+	.byte	8,1,56,41
+	.word	201
+	.byte	0,2
+	.byte	'char',0,1,6,6
+	.word	305
+	.byte	4
+	.word	313
+	.byte	7
+	.byte	'Ifx_Lwip_printf',0,2,123,6
+	.word	162
+	.byte	1,1,1,1,9
+	.byte	's',0,2,123,34
+	.word	318
+	.byte	10,2,123,37,0
+.L206:
+	.byte	2
+	.byte	'unsigned short int',0,2,7,7
+	.byte	'mem_malloc',0,3,74,7
+	.word	176
+	.byte	1,1,1,1,9
+	.byte	'size',0,3,74,29
+	.word	366
+	.byte	0,11
+	.byte	'mem_free',0,3,76,7,1,1,1,1,9
+	.byte	'mem',0,3,76,22
+	.word	176
+	.byte	0
+.L230:
+	.byte	2
+	.byte	'unsigned char',0,1,8,12
+	.byte	'pbuf',0,4,186,1,8,16,13
+	.byte	'next',0
+	.word	.L371-.L87
+	.byte	4,2,35,0,13
+	.byte	'payload',0
+	.word	176
+	.byte	4,2,35,4,13
+	.byte	'tot_len',0
+	.word	366
+	.byte	2,2,35,8,13
+	.byte	'len',0
+	.word	366
+	.byte	2,2,35,10,13
+	.byte	'type_internal',0
+	.word	455
+	.byte	1,2,35,12,13
+	.byte	'flags',0
+	.word	455
+	.byte	1,2,35,13,13
+	.byte	'ref',0
+	.word	455
+	.byte	1,2,35,14,13
+	.byte	'if_idx',0
+	.word	455
+	.byte	1,2,35,15,0
+.L371:
+	.byte	4
+	.word	472
+	.byte	11
+	.byte	'pbuf_ref',0,4,164,2,6,1,1,1,1,9
+	.byte	'p',0,4,164,2,28
+	.word	612
+	.byte	0,7
+	.byte	'pbuf_free',0,4,165,2,6
+	.word	455
+	.byte	1,1,1,1,9
+	.byte	'p',0,4,165,2,29
+	.word	612
+	.byte	0,11
+	.byte	'pbuf_chain',0,4,168,2,6,1,1,1,1,9
+	.byte	'head',0,4,168,2,30
+	.word	612
+	.byte	9
+	.byte	'tail',0,4,168,2,49
+	.word	612
+	.byte	0,2
+	.byte	'unsigned long int',0,4,7,12
+	.byte	'ip4_addr',0,6,51,8,4,13
+	.byte	'addr',0
+	.word	731
+	.byte	4,2,35,0,0,14
+	.byte	'tcp_state',0,7,56,6,1,15
+	.byte	'CLOSED',0,0,15
+	.byte	'LISTEN',0,1,15
+	.byte	'SYN_SENT',0,2,15
+	.byte	'SYN_RCVD',0,3,15
+	.byte	'ESTABLISHED',0,4,15
+	.byte	'FIN_WAIT_1',0,5,15
+	.byte	'FIN_WAIT_2',0,6,15
+	.byte	'CLOSE_WAIT',0,7,15
+	.byte	'CLOSING',0,8,15
+	.byte	'LAST_ACK',0,9,15
+	.byte	'TIME_WAIT',0,10,0,2
+	.byte	'short int',0,2,5,16
+	.byte	'tcp_seg',0,5,210,2,10,1,4
+	.word	936
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	176
+	.byte	18
+	.word	.L237-.L87
+	.byte	18
+	.word	162
+	.byte	0,4
+	.word	955
+	.byte	19
+	.byte	'tcp_accept_fn',0,5,70,17
+	.word	978
+	.byte	12
+	.byte	'tcp_pcb_listen',0,5,223,1,8,28,13
+	.byte	'local_ip',0
+	.word	752
+	.byte	4,2,35,0,13
+	.byte	'remote_ip',0
+	.word	752
+	.byte	4,2,35,4,13
+	.byte	'netif_idx',0
+	.word	455
+	.byte	1,2,35,8,13
+	.byte	'so_options',0
+	.word	455
+	.byte	1,2,35,9,13
+	.byte	'tos',0
+	.word	455
+	.byte	1,2,35,10,13
+	.byte	'ttl',0
+	.word	455
+	.byte	1,2,35,11,13
+	.byte	'next',0
+	.word	.L372-.L87
+	.byte	4,2,35,12,13
+	.byte	'callback_arg',0
+	.word	176
+	.byte	4,2,35,16,13
+	.byte	'state',0
+	.word	781
+	.byte	1,2,35,20,13
+	.byte	'prio',0
+	.word	455
+	.byte	1,2,35,21,13
+	.byte	'local_port',0
+	.word	366
+	.byte	2,2,35,22,13
+	.byte	'accept',0
+	.word	983
+	.byte	4,2,35,24,0
+.L372:
+	.byte	4
+	.word	1005
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	176
+	.byte	18
+	.word	.L237-.L87
+	.byte	18
+	.word	366
+	.byte	0,4
+	.word	1235
+	.byte	19
+	.byte	'tcp_sent_fn',0,5,96,17
+	.word	1258
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	176
+	.byte	18
+	.word	.L237-.L87
+	.byte	18
+	.word	612
+	.byte	18
+	.word	162
+	.byte	0,4
+	.word	1283
+	.byte	19
+	.byte	'tcp_recv_fn',0,5,82,17
+	.word	1311
+	.byte	19
+	.byte	'tcp_connected_fn',0,5,134,1,17
+	.word	978
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	176
+	.byte	18
+	.word	.L237-.L87
+	.byte	0,4
+	.word	1362
+	.byte	19
+	.byte	'tcp_poll_fn',0,5,108,17
+	.word	1380
+	.byte	20,1,1,18
+	.word	176
+	.byte	18
+	.word	162
+	.byte	0,4
+	.word	1405
+	.byte	19
+	.byte	'tcp_err_fn',0,5,120,17
+	.word	1419
+	.byte	12
+	.byte	'tcp_pcb',0,5,242,1,8,156,1,13
+	.byte	'local_ip',0
+	.word	752
+	.byte	4,2,35,0,13
+	.byte	'remote_ip',0
+	.word	752
+	.byte	4,2,35,4,13
+	.byte	'netif_idx',0
+	.word	455
+	.byte	1,2,35,8,13
+	.byte	'so_options',0
+	.word	455
+	.byte	1,2,35,9,13
+	.byte	'tos',0
+	.word	455
+	.byte	1,2,35,10,13
+	.byte	'ttl',0
+	.word	455
+	.byte	1,2,35,11,13
+	.byte	'next',0
+	.word	.L237-.L87
+	.byte	4,2,35,12,13
+	.byte	'callback_arg',0
+	.word	176
+	.byte	4,2,35,16,13
+	.byte	'state',0
+	.word	781
+	.byte	1,2,35,20,13
+	.byte	'prio',0
+	.word	455
+	.byte	1,2,35,21,13
+	.byte	'local_port',0
+	.word	366
+	.byte	2,2,35,22,13
+	.byte	'remote_port',0
+	.word	366
+	.byte	2,2,35,24,13
+	.byte	'flags',0
+	.word	366
+	.byte	2,2,35,26,13
+	.byte	'polltmr',0
+	.word	455
+	.byte	1,2,35,28,13
+	.byte	'pollinterval',0
+	.word	455
+	.byte	1,2,35,29,13
+	.byte	'last_timer',0
+	.word	455
+	.byte	1,2,35,30,13
+	.byte	'tmr',0
+	.word	731
+	.byte	4,2,35,32,13
+	.byte	'rcv_nxt',0
+	.word	731
+	.byte	4,2,35,36,13
+	.byte	'rcv_wnd',0
+	.word	366
+	.byte	2,2,35,40,13
+	.byte	'rcv_ann_wnd',0
+	.word	366
+	.byte	2,2,35,42,13
+	.byte	'rcv_ann_right_edge',0
+	.word	731
+	.byte	4,2,35,44,13
+	.byte	'rtime',0
+	.word	923
+	.byte	2,2,35,48,13
+	.byte	'mss',0
+	.word	366
+	.byte	2,2,35,50,13
+	.byte	'rttest',0
+	.word	731
+	.byte	4,2,35,52,13
+	.byte	'rtseq',0
+	.word	731
+	.byte	4,2,35,56,13
+	.byte	'sa',0
+	.word	923
+	.byte	2,2,35,60,13
+	.byte	'sv',0
+	.word	923
+	.byte	2,2,35,62,13
+	.byte	'rto',0
+	.word	923
+	.byte	2,2,35,64,13
+	.byte	'nrtx',0
+	.word	455
+	.byte	1,2,35,66,13
+	.byte	'dupacks',0
+	.word	455
+	.byte	1,2,35,67,13
+	.byte	'lastack',0
+	.word	731
+	.byte	4,2,35,68,13
+	.byte	'cwnd',0
+	.word	366
+	.byte	2,2,35,72,13
+	.byte	'ssthresh',0
+	.word	366
+	.byte	2,2,35,74,13
+	.byte	'rto_end',0
+	.word	731
+	.byte	4,2,35,76,13
+	.byte	'snd_nxt',0
+	.word	731
+	.byte	4,2,35,80,13
+	.byte	'snd_wl1',0
+	.word	731
+	.byte	4,2,35,84,13
+	.byte	'snd_wl2',0
+	.word	731
+	.byte	4,2,35,88,13
+	.byte	'snd_lbb',0
+	.word	731
+	.byte	4,2,35,92,13
+	.byte	'snd_wnd',0
+	.word	366
+	.byte	2,2,35,96,13
+	.byte	'snd_wnd_max',0
+	.word	366
+	.byte	2,2,35,98,13
+	.byte	'snd_buf',0
+	.word	366
+	.byte	2,2,35,100,13
+	.byte	'snd_queuelen',0
+	.word	366
+	.byte	2,2,35,102,13
+	.byte	'unsent_oversize',0
+	.word	366
+	.byte	2,2,35,104,13
+	.byte	'bytes_acked',0
+	.word	366
+	.byte	2,2,35,106,13
+	.byte	'unsent',0
+	.word	950
+	.byte	4,2,35,108,13
+	.byte	'unacked',0
+	.word	950
+	.byte	4,2,35,112,13
+	.byte	'ooseq',0
+	.word	950
+	.byte	4,2,35,116,13
+	.byte	'refused_data',0
+	.word	612
+	.byte	4,2,35,120,13
+	.byte	'listener',0
+	.word	1230
+	.byte	4,2,35,124,13
+	.byte	'sent',0
+	.word	1263
+	.byte	4,3,35,128,1,13
+	.byte	'recv',0
+	.word	1316
+	.byte	4,3,35,132,1,13
+	.byte	'connected',0
+	.word	1336
+	.byte	4,3,35,136,1,13
+	.byte	'poll',0
+	.word	1385
+	.byte	4,3,35,140,1,13
+	.byte	'errf',0
+	.word	1424
+	.byte	4,3,35,144,1,13
+	.byte	'keep_idle',0
+	.word	731
+	.byte	4,3,35,148,1,13
+	.byte	'persist_cnt',0
+	.word	455
+	.byte	1,3,35,152,1,13
+	.byte	'persist_backoff',0
+	.word	455
+	.byte	1,3,35,153,1,13
+	.byte	'persist_probe',0
+	.word	455
+	.byte	1,3,35,154,1,13
+	.byte	'keep_cnt_sent',0
+	.word	455
+	.byte	1,3,35,155,1,0
+.L237:
+	.byte	4
+	.word	1443
+	.byte	21
+	.byte	'tcp_new',0,5,155,3,18
+	.word	2505
+	.byte	1,1,1,1,4
+	.word	955
+	.byte	4
+	.word	1235
+	.byte	4
+	.word	1283
+	.byte	4
+	.word	955
+	.byte	4
+	.word	1362
+	.byte	4
+	.word	1405
+	.byte	11
+	.byte	'tcp_arg',0,5,158,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,158,3,47
+	.word	2505
+	.byte	9
+	.byte	'arg',0,5,158,3,58
+	.word	176
+	.byte	0,11
+	.byte	'tcp_recv',0,5,160,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,160,3,47
+	.word	2505
+	.byte	9
+	.byte	'recv',0,5,160,3,64
+	.word	1316
+	.byte	0,11
+	.byte	'tcp_sent',0,5,161,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,161,3,47
+	.word	2505
+	.byte	9
+	.byte	'sent',0,5,161,3,64
+	.word	1263
+	.byte	0,11
+	.byte	'tcp_err',0,5,162,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,162,3,47
+	.word	2505
+	.byte	9
+	.byte	'err',0,5,162,3,63
+	.word	1424
+	.byte	0,11
+	.byte	'tcp_accept',0,5,163,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,163,3,47
+	.word	2505
+	.byte	9
+	.byte	'accept',0,5,163,3,66
+	.word	983
+	.byte	0,11
+	.byte	'tcp_poll',0,5,165,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,165,3,47
+	.word	2505
+	.byte	9
+	.byte	'poll',0,5,165,3,64
+	.word	1385
+	.byte	9
+	.byte	'interval',0,5,165,3,75
+	.word	455
+	.byte	0,11
+	.byte	'tcp_recved',0,5,201,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,201,3,47
+	.word	2505
+	.byte	9
+	.byte	'len',0,5,201,3,58
+	.word	366
+	.byte	0,6
+	.word	752
+	.byte	4
+	.word	2902
+	.byte	7
+	.byte	'tcp_bind',0,5,202,3,18
+	.word	162
+	.byte	1,1,1,1,9
+	.byte	'pcb',0,5,202,3,47
+	.word	2505
+	.byte	9
+	.byte	'ipaddr',0,5,202,3,69
+	.word	2907
+	.byte	9
+	.byte	'port',0,5,203,3,37
+	.word	366
+	.byte	0,7
+	.byte	'tcp_listen_with_backlog',0,5,209,3,18
+	.word	2505
+	.byte	1,1,1,1,9
+	.byte	'pcb',0,5,209,3,58
+	.word	2505
+	.byte	9
+	.byte	'backlog',0,5,209,3,68
+	.word	455
+	.byte	0,11
+	.byte	'tcp_abort',0,5,213,3,18,1,1,1,1,9
+	.byte	'pcb',0,5,213,3,45
+	.word	2505
+	.byte	0,7
+	.byte	'tcp_close',0,5,214,3,18
+	.word	162
+	.byte	1,1,1,1,9
+	.byte	'pcb',0,5,214,3,47
+	.word	2505
+	.byte	0,7
+	.byte	'tcp_write',0,5,217,3,18
+	.word	162
+	.byte	1,1,1,1,9
+	.byte	'pcb',0,5,217,3,47
+	.word	2505
+	.byte	9
+	.byte	'dataptr',0,5,217,3,64
+	.word	191
+	.byte	9
+	.byte	'len',0,5,217,3,79
+	.word	366
+	.byte	9
+	.byte	'apiflags',0,5,218,3,36
+	.word	455
+	.byte	0,22
+	.byte	'MPC_sub_step',0,8,94,13,1,1,1,1
+.L177:
+	.byte	4
+	.word	1443
+.L187:
+	.byte	4
+	.word	472
+	.byte	2
+	.byte	'double',0,8,4,23,40
+	.word	3232
+	.byte	24,4,0,23,32
+	.word	3232
+	.byte	24,3,0,25,9,30,9,88,13
+	.byte	'state',0
+	.word	455
+	.byte	1,2,35,0,13
+	.byte	'pcb',0
+	.word	3222
+	.byte	4,2,35,4,13
+	.byte	'p',0
+	.word	3227
+	.byte	4,2,35,8,13
+	.byte	'input',0
+	.word	3242
+	.byte	40,2,35,12,13
+	.byte	'output',0
+	.word	3251
+	.byte	32,2,35,52,13
+	.byte	'nextFreeStoragePos',0
+	.word	366
+	.byte	2,2,35,84,0
+.L182:
+	.byte	4
+	.word	3260
+.L214:
+	.byte	4
+	.word	455
+.L221:
+	.byte	4
+	.word	3232
+	.byte	26
+	.byte	'__INDIRECT__',0,9,1,1,1,1,1,19
+	.byte	'__wchar_t',0,9,1,1
+	.word	923
+	.byte	19
+	.byte	'__size_t',0,9,1,1
+	.word	201
+	.byte	19
+	.byte	'__ptrdiff_t',0,9,1,1
+	.word	155
+	.byte	27,1,4
+	.word	3454
+	.byte	19
+	.byte	'__codeptr',0,9,1,1
+	.word	3456
+	.byte	19
+	.byte	'__intptr_t',0,9,1,1
+	.word	155
+	.byte	19
+	.byte	'__uintptr_t',0,9,1,1
+	.word	201
+	.byte	19
+	.byte	'size_t',0,1,29,25
+	.word	201
+	.byte	19
+	.byte	'uint8',0,10,108,29
+	.word	455
+	.byte	19
+	.byte	'uint16',0,10,112,29
+	.word	366
+	.byte	19
+	.byte	'uint32',0,10,116,29
+	.word	731
+	.byte	19
+	.byte	'sint8',0,10,125,29
+	.word	162
+	.byte	19
+	.byte	'sint16',0,10,129,1,29
+	.word	923
+	.byte	2
+	.byte	'long int',0,4,5,19
+	.byte	'sint32',0,10,134,1,29
+	.word	3607
+	.byte	2
+	.byte	'long long int',0,8,5,19
+	.byte	'sint64',0,10,141,1,29
+	.word	3635
+	.byte	2
+	.byte	'float',0,4,4,19
+	.byte	'float32',0,10,170,1,29
+	.word	3668
+	.byte	19
+	.byte	'pvoid',0,11,54,28
+	.word	176
+	.byte	19
+	.byte	'Ifx_TickTime',0,11,76,28
+	.word	3635
+	.byte	19
+	.byte	'u8_t',0,2,85,16
+	.word	455
+	.byte	19
+	.byte	'u16_t',0,2,86,16
+	.word	366
+	.byte	19
+	.byte	'u32_t',0,2,87,16
+	.word	731
+	.byte	19
+	.byte	's8_t',0,2,88,16
+	.word	162
+	.byte	19
+	.byte	's16_t',0,2,89,16
+	.word	923
+	.byte	19
+	.byte	'intmax_t',0,12,198,2,41
+	.word	3635
+	.byte	19
+	.byte	'mem_size_t',0,3,67,15
+	.word	366
+	.byte	19
+	.byte	'tcpwnd_size_t',0,7,53,15
+	.word	366
+	.byte	19
+	.byte	'err_t',0,13,96,14
+	.word	162
+	.byte	20,1,1,18
+	.word	612
+	.byte	0,4
+	.word	3870
+	.byte	19
+	.byte	'pbuf_free_custom_fn',0,4,242,1,16
+	.word	3879
+	.byte	19
+	.byte	'ip4_addr_t',0,6,57,25
+	.word	752
+	.byte	19
+	.byte	'ip_addr_t',0,14,142,2,20
+	.word	752
+	.byte	6
+	.word	752
+	.byte	28
+	.byte	'ip_addr_any',0,14,241,2,24
+	.word	3951
+	.byte	1,1,6
+	.word	752
+	.byte	4
+	.word	3979
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	.L373-.L87
+	.byte	18
+	.word	612
+	.byte	18
+	.word	3984
+	.byte	0,4
+	.word	3989
+	.byte	19
+	.byte	'netif_output_fn',0,15,189,1,17
+	.word	4012
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	.L373-.L87
+	.byte	18
+	.word	612
+	.byte	0,4
+	.word	4042
+	.byte	19
+	.byte	'netif_linkoutput_fn',0,15,212,1,17
+	.word	4060
+	.byte	23,4
+	.word	176
+	.byte	24,0,0,23,6
+	.word	455
+	.byte	24,5,0,23,2
+	.word	305
+	.byte	24,1,0,12
+	.byte	'netif',0,15,132,2,8,56,13
+	.byte	'next',0
+	.word	.L373-.L87
+	.byte	4,2,35,0,13
+	.byte	'ip_addr',0
+	.word	752
+	.byte	4,2,35,4,13
+	.byte	'netmask',0
+	.word	752
+	.byte	4,2,35,8,13
+	.byte	'gw',0
+	.word	752
+	.byte	4,2,35,12,13
+	.byte	'input',0
+	.word	.L374-.L87
+	.byte	4,2,35,16,13
+	.byte	'output',0
+	.word	4017
+	.byte	4,2,35,20,13
+	.byte	'linkoutput',0
+	.word	4065
+	.byte	4,2,35,24,13
+	.byte	'state',0
+	.word	176
+	.byte	4,2,35,28,13
+	.byte	'client_data',0
+	.word	4094
+	.byte	4,2,35,32,13
+	.byte	'hostname',0
+	.word	318
+	.byte	4,2,35,36,13
+	.byte	'mtu',0
+	.word	366
+	.byte	2,2,35,40,13
+	.byte	'hwaddr',0
+	.word	4103
+	.byte	6,2,35,42,13
+	.byte	'hwaddr_len',0
+	.word	455
+	.byte	1,2,35,48,13
+	.byte	'flags',0
+	.word	455
+	.byte	1,2,35,49,13
+	.byte	'name',0
+	.word	4112
+	.byte	2,2,35,50,13
+	.byte	'num',0
+	.word	455
+	.byte	1,2,35,52,13
+	.byte	'rs_count',0
+	.word	455
+	.byte	1,2,35,53,0
+.L373:
+	.byte	4
+	.word	4121
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	612
+	.byte	18
+	.word	4408
+	.byte	0,4
+	.word	4413
+.L374:
+	.byte	19
+	.byte	'netif_input_fn',0,15,178,1,17
+	.word	4431
+	.byte	4
+	.word	4413
+	.byte	4
+	.word	3989
+	.byte	4
+	.word	4042
+	.byte	12
+	.byte	'link_changed_s',0,15,213,4,10,1,13
+	.byte	'state',0
+	.word	455
+	.byte	1,2,35,0,0,12
+	.byte	'status_changed_s',0,15,219,4,10,1,13
+	.byte	'state',0
+	.word	455
+	.byte	1,2,35,0,0,12
+	.byte	'ipv4_changed_s',0,15,225,4,10,12,13
+	.byte	'old_address',0
+	.word	2907
+	.byte	4,2,35,0,13
+	.byte	'old_netmask',0
+	.word	2907
+	.byte	4,2,35,4,13
+	.byte	'old_gw',0
+	.word	2907
+	.byte	4,2,35,8,0,12
+	.byte	'ipv6_set_s',0,15,233,4,10,8,13
+	.byte	'addr_index',0
+	.word	162
+	.byte	1,2,35,0,13
+	.byte	'old_address',0
+	.word	2907
+	.byte	4,2,35,4,0,12
+	.byte	'ipv6_addr_state_changed_s',0,15,241,4,10,8,13
+	.byte	'addr_index',0
+	.word	162
+	.byte	1,2,35,0,13
+	.byte	'old_state',0
+	.word	455
+	.byte	1,2,35,1,13
+	.byte	'address',0
+	.word	2907
+	.byte	4,2,35,4,0,29,15,210,4,9,12,13
+	.byte	'link_changed',0
+	.word	4475
+	.byte	1,2,35,0,13
+	.byte	'status_changed',0
+	.word	4512
+	.byte	1,2,35,0,13
+	.byte	'ipv4_changed',0
+	.word	4551
+	.byte	12,2,35,0,13
+	.byte	'ipv6_set',0
+	.word	4631
+	.byte	8,2,35,0,13
+	.byte	'ipv6_addr_state_changed',0
+	.word	4690
+	.byte	8,2,35,0,0,6
+	.word	4779
+	.byte	4
+	.word	4905
+	.byte	20,1,1,18
+	.word	4408
+	.byte	18
+	.word	366
+	.byte	18
+	.word	4910
+	.byte	0,4
+	.word	4915
+	.byte	19
+	.byte	'netif_ext_callback_fn',0,15,132,5,16
+	.word	4934
+	.byte	12
+	.byte	'ip4_addr_packed',0,16,53,8,4,13
+	.byte	'addr',0
+	.word	731
+	.byte	4,2,35,0,0,19
+	.byte	'ip4_addr_p_t',0,16,61,32
+	.word	4970
+	.byte	20,1,1,18
+	.word	455
+	.byte	18
+	.word	176
+	.byte	0,4
+	.word	5027
+	.byte	19
+	.byte	'tcp_extarg_callback_pcb_destroyed_fn',0,5,173,1,16
+	.word	5041
+	.byte	17
+	.word	162
+	.byte	1,1,18
+	.word	455
+	.byte	18
+	.word	1230
+	.byte	18
+	.word	2505
+	.byte	0,4
+	.word	5092
+	.byte	19
+	.byte	'tcp_extarg_callback_passive_open_fn',0,5,182,1,17
+	.word	5115
+	.byte	19
+	.byte	'tcpflags_t',0,5,206,1,15
+	.word	366
+	.byte	19
+	.byte	'_iob_flag_t',0,17,82,25
+	.word	366
+	.byte	19
+	.byte	'uint8_T',0,18,52,23
+	.word	455
+	.byte	19
+	.byte	'int32_T',0,18,55,13
+	.word	155
+	.byte	19
+	.byte	'uint32_T',0,18,56,22
+	.word	201
+	.byte	19
+	.byte	'real32_T',0,18,57,15
+	.word	3668
+	.byte	19
+	.byte	'real_T',0,18,64,16
+	.word	3232
+	.byte	19
+	.byte	'time_T',0,18,65,16
+	.word	3232
+	.byte	19
+	.byte	'boolean_T',0,18,66,23
+	.word	455
+	.byte	19
+	.byte	'int_T',0,18,67,13
+	.word	155
+	.byte	19
+	.byte	'char_T',0,18,70,14
+	.word	305
+	.byte	30,19,21,9,1,15
+	.byte	'SS_MATRIX_NONE',0,0,15
+	.byte	'SS_MATRIX_CONSTANT',0,1,15
+	.byte	'SS_MATRIX_TIMEDEP',0,2,15
+	.byte	'SS_MATRIX_STATEDEP',0,3,0,19
+	.byte	'ssMatrixType',0,19,26,3
+	.word	5348
+	.byte	30,19,28,9,1,15
+	.byte	'SOLVER_MODE_AUTO',0,0,15
+	.byte	'SOLVER_MODE_SINGLETASKING',0,1,15
+	.byte	'SOLVER_MODE_MULTITASKING',0,2,0,19
+	.byte	'SolverMode',0,19,33,3
+	.word	5454
+	.byte	30,19,35,9,1,15
+	.byte	'MINOR_TIME_STEP',0,0,15
+	.byte	'MAJOR_TIME_STEP',0,1,0,19
+	.byte	'SimTimeStep',0,19,38,3
+	.word	5553
+	.byte	20,1,1,18
+	.word	176
+	.byte	0,4
+	.word	5615
+	.byte	19
+	.byte	'rtMdlInitializeSizesFcn',0,19,44,16
+	.word	5624
+	.byte	19
+	.byte	'rtMdlInitializeSampleTimesFcn',0,19,45,16
+	.word	5624
+	.byte	19
+	.byte	'rtMdlStartFcn',0,19,46,16
+	.word	5624
+	.byte	20,1,1,18
+	.word	176
+	.byte	18
+	.word	155
+	.byte	0,4
+	.word	5721
+	.byte	19
+	.byte	'rtMdlOutputsFcn',0,19,47,16
+	.word	5735
+	.byte	19
+	.byte	'rtMdlUpdateFcn',0,19,48,16
+	.word	5735
+	.byte	19
+	.byte	'rtMdlDerivativesFcn',0,19,49,16
+	.word	5624
+	.byte	19
+	.byte	'rtMdlProjectionFcn',0,19,50,16
+	.word	5624
+	.byte	19
+	.byte	'rtMdlMassMatrixFcn',0,19,51,16
+	.word	5624
+	.byte	19
+	.byte	'rtMdlForcingFunctionFcn',0,19,52,16
+	.word	5624
+	.byte	19
+	.byte	'rtMdlTerminateFcn',0,19,53,16
+	.word	5624
+	.byte	12
+	.byte	'_RTWRTModelMethodsInfo_tag',0,19,62,16,44,13
+	.byte	'rtModelPtr',0
+	.word	176
+	.byte	4,2,35,0,13
+	.byte	'rtmInitSizesFcn',0
+	.word	5629
+	.byte	4,2,35,4,13
+	.byte	'rtmInitSampTimesFcn',0
+	.word	5661
+	.byte	4,2,35,8,13
+	.byte	'rtmStartFcn',0
+	.word	5699
+	.byte	4,2,35,12,13
+	.byte	'rtmOutputsFcn',0
+	.word	5740
+	.byte	4,2,35,16,13
+	.byte	'rtmUpdateFcn',0
+	.word	5764
+	.byte	4,2,35,20,13
+	.byte	'rtmDervisFcn',0
+	.word	5787
+	.byte	4,2,35,24,13
+	.byte	'rtmProjectionFcn',0
+	.word	5815
+	.byte	4,2,35,28,13
+	.byte	'rtmMassMatrixFcn',0
+	.word	5842
+	.byte	4,2,35,32,13
+	.byte	'rtmForcingFunctionFcn',0
+	.word	5869
+	.byte	4,2,35,36,13
+	.byte	'rtmTerminateFcn',0
+	.word	5901
+	.byte	4,2,35,40,0,19
+	.byte	'RTWRTModelMethodsInfo',0,19,77,3
+	.word	5927
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5721
+	.byte	4
+	.word	5721
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5615
+	.byte	4
+	.word	5615
+	.byte	30,20,35,9,1,15
+	.byte	'SL_JM_BD_AUTO',0,0,15
+	.byte	'SL_JM_BD_SPARSE_PERTURBATION',0,1,15
+	.byte	'SL_JM_BD_FULL_PERTURBATION',0,2,15
+	.byte	'SL_JM_BD_SPARSE_ANALYTICAL',0,3,15
+	.byte	'SL_JM_BD_FULL_ANALYTICAL',0,4,0,19
+	.byte	'slJmBdControl',0,20,41,3
+	.word	6310
+	.byte	4
+	.word	5553
+	.byte	6
+	.word	305
+	.byte	4
+	.word	6475
+	.byte	4
+	.word	3232
+	.byte	4
+	.word	3232
+	.byte	4
+	.word	6490
+	.byte	4
+	.word	6485
+	.byte	4
+	.word	155
+	.byte	4
+	.word	6505
+	.byte	4
+	.word	455
+	.byte	4
+	.word	6480
+	.byte	4
+	.word	5927
+	.byte	12
+	.byte	'_ssSolverInfo_tag',0,20,44,16,244,1,13
+	.byte	'rtModelPtr',0
+	.word	176
+	.byte	4,2,35,0,13
+	.byte	'simTimeStepPtr',0
+	.word	6470
+	.byte	4,2,35,4,13
+	.byte	'solverData',0
+	.word	176
+	.byte	4,2,35,8,13
+	.byte	'solverName',0
+	.word	6480
+	.byte	4,2,35,12,13
+	.byte	'isVariableStepSolver',0
+	.word	455
+	.byte	1,2,35,16,13
+	.byte	'solverNeedsReset',0
+	.word	455
+	.byte	1,2,35,17,13
+	.byte	'solverMode',0
+	.word	5454
+	.byte	1,2,35,18,13
+	.byte	'solverStopTime',0
+	.word	3232
+	.byte	8,2,35,20,13
+	.byte	'stepSizePtr',0
+	.word	6485
+	.byte	4,2,35,28,13
+	.byte	'minStepSize',0
+	.word	3232
+	.byte	8,2,35,32,13
+	.byte	'maxStepSize',0
+	.word	3232
+	.byte	8,2,35,40,13
+	.byte	'fixedStepSize',0
+	.word	3232
+	.byte	8,2,35,48,13
+	.byte	'solverShapePreserveControl',0
+	.word	155
+	.byte	4,2,35,56,13
+	.byte	'solverMaxConsecutiveMinStep',0
+	.word	155
+	.byte	4,2,35,60,13
+	.byte	'maxNumMinSteps',0
+	.word	155
+	.byte	4,2,35,64,13
+	.byte	'solverMaxOrder',0
+	.word	155
+	.byte	4,2,35,68,13
+	.byte	'solverConsecutiveZCsStepRelTol',0
+	.word	3232
+	.byte	8,2,35,72,13
+	.byte	'solverMaxConsecutiveZCs',0
+	.word	155
+	.byte	4,2,35,80,13
+	.byte	'solverExtrapolationOrder',0
+	.word	155
+	.byte	4,2,35,84,13
+	.byte	'solverNumberNewtonIterations',0
+	.word	155
+	.byte	4,2,35,88,13
+	.byte	'solverRefineFactor',0
+	.word	155
+	.byte	4,2,35,92,13
+	.byte	'solverRelTol',0
+	.word	3232
+	.byte	8,2,35,96,13
+	.byte	'unused_real_T_1',0
+	.word	3232
+	.byte	8,2,35,104,13
+	.byte	'dXPtr',0
+	.word	6495
+	.byte	4,2,35,112,13
+	.byte	'tPtr',0
+	.word	6500
+	.byte	4,2,35,116,13
+	.byte	'numContStatesPtr',0
+	.word	6505
+	.byte	4,2,35,120,13
+	.byte	'contStatesPtr',0
+	.word	6495
+	.byte	4,2,35,124,13
+	.byte	'numPeriodicContStatesPtr',0
+	.word	6505
+	.byte	4,3,35,128,1,13
+	.byte	'periodicContStateIndicesPtr',0
+	.word	6510
+	.byte	4,3,35,132,1,13
+	.byte	'periodicContStateRangesPtr',0
+	.word	6495
+	.byte	4,3,35,136,1,13
+	.byte	'zcSignalVector',0
+	.word	6490
+	.byte	4,3,35,140,1,13
+	.byte	'zcEventsVector',0
+	.word	6515
+	.byte	4,3,35,144,1,13
+	.byte	'zcSignalAttrib',0
+	.word	6515
+	.byte	4,3,35,148,1,13
+	.byte	'zcSignalVectorLength',0
+	.word	155
+	.byte	4,3,35,152,1,13
+	.byte	'reserved',0
+	.word	6515
+	.byte	4,3,35,156,1,13
+	.byte	'foundContZcEvents',0
+	.word	455
+	.byte	1,3,35,160,1,13
+	.byte	'isAtLeftPostOfContZcEvent',0
+	.word	455
+	.byte	1,3,35,161,1,13
+	.byte	'isAtRightPostOfContZcEvent',0
+	.word	455
+	.byte	1,3,35,162,1,13
+	.byte	'adaptiveZcDetection',0
+	.word	455
+	.byte	1,3,35,163,1,13
+	.byte	'numZcSignals',0
+	.word	155
+	.byte	4,3,35,164,1,13
+	.byte	'stateProjection',0
+	.word	455
+	.byte	1,3,35,168,1,13
+	.byte	'robustResetMethod',0
+	.word	455
+	.byte	1,3,35,169,1,13
+	.byte	'updateJacobianAtReset',0
+	.word	455
+	.byte	1,3,35,170,1,13
+	.byte	'consistencyChecking',0
+	.word	455
+	.byte	1,3,35,171,1,13
+	.byte	'massMatrixType',0
+	.word	5348
+	.byte	1,3,35,172,1,13
+	.byte	'massMatrixNzMax',0
+	.word	155
+	.byte	4,3,35,174,1,13
+	.byte	'massMatrixIr',0
+	.word	6505
+	.byte	4,3,35,180,1,13
+	.byte	'massMatrixJc',0
+	.word	6505
+	.byte	4,3,35,184,1,13
+	.byte	'massMatrixPr',0
+	.word	6490
+	.byte	4,3,35,188,1,13
+	.byte	'errStatusPtr',0
+	.word	6520
+	.byte	4,3,35,192,1,13
+	.byte	'modelMethodsPtr',0
+	.word	6525
+	.byte	4,3,35,196,1,13
+	.byte	'zcThreshold',0
+	.word	3232
+	.byte	8,3,35,200,1,13
+	.byte	'zeroCrossAlgorithm',0
+	.word	155
+	.byte	4,3,35,208,1,13
+	.byte	'consecutiveZCsError',0
+	.word	155
+	.byte	4,3,35,212,1,13
+	.byte	'CTOutputIncnstWithState',0
+	.word	455
+	.byte	1,3,35,216,1,13
+	.byte	'isComputingJacobian',0
+	.word	455
+	.byte	1,3,35,217,1,13
+	.byte	'solverJacobianMethodControl',0
+	.word	6310
+	.byte	1,3,35,218,1,13
+	.byte	'ignoredZcDiagnostic',0
+	.word	155
+	.byte	4,3,35,220,1,13
+	.byte	'maskedZcDiagnostic',0
+	.word	155
+	.byte	4,3,35,224,1,13
+	.byte	'isOutputMethodComputed',0
+	.word	455
+	.byte	1,3,35,228,1,13
+	.byte	'maxZcBracketingIterations',0
+	.word	155
+	.byte	4,3,35,230,1,13
+	.byte	'isMinorOutputWithModeChange',0
+	.word	455
+	.byte	1,3,35,234,1,13
+	.byte	'maxZcPerStep',0
+	.word	155
+	.byte	4,3,35,236,1,13
+	.byte	'zcSignalPtr',0
+	.word	6495
+	.byte	4,3,35,240,1,0,19
+	.byte	'ssSolverInfo',0,20,124,3
+	.word	6530
+	.byte	25,8,61,9,40,13
+	.byte	'Egoval',0
+	.word	3232
+	.byte	8,2,35,0,13
+	.byte	'Range',0
+	.word	3232
+	.byte	8,2,35,8,13
+	.byte	'FC_velocity',0
+	.word	3232
+	.byte	8,2,35,16,13
+	.byte	'RPM',0
+	.word	3232
+	.byte	8,2,35,24,13
+	.byte	'GEAR',0
+	.word	3232
+	.byte	8,2,35,32,0,19
+	.byte	'ExtU_MPC_sub_T',0,8,67,3
+	.word	8333
+	.byte	25,8,70,9,32,13
+	.byte	'throttle',0
+	.word	3232
+	.byte	8,2,35,0,13
+	.byte	'brake',0
+	.word	3232
+	.byte	8,2,35,8,13
+	.byte	'drive_mode',0
+	.word	3232
+	.byte	8,2,35,16,13
+	.byte	'target_gear',0
+	.word	3232
+	.byte	8,2,35,24,0,19
+	.byte	'ExtY_MPC_sub_T',0,8,75,3
+	.word	8441
+	.byte	28
+	.byte	'MPC_sub_U',0,8,86,23
+	.word	8333
+	.byte	1,1,28
+	.byte	'MPC_sub_Y',0,8,89,23
+	.word	8441
+	.byte	1,1,19
+	.byte	'tcpPcb',0,9,27,24
+	.word	1443
+	.byte	19
+	.byte	'pBuf',0,9,28,21
+	.word	472
+	.byte	19
+	.byte	'EchoSession',0,9,43,3
+	.word	3260
+.L240:
+	.byte	31
+	.word	731
+.L241:
+	.byte	31
+	.word	731
+.L242:
+	.byte	31
+	.word	731
+.L243:
+	.byte	31
+	.word	731
+.L244:
+	.byte	31
+	.word	731
+.L245:
+	.byte	31
+	.word	731
+.L246:
+	.byte	31
+	.word	731
+.L247:
+	.byte	31
+	.word	366
+.L248:
+	.byte	31
+	.word	366
+.L249:
+	.byte	31
+	.word	366
+.L250:
+	.byte	31
+	.word	366
+.L251:
+	.byte	31
+	.word	366
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L88:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,59,0,3,8,0,0,4,15,0,73,19,0
+	.byte	0,5,55,0,73,19,0,0,6,38,0,73,19,0,0,7,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,8,5
+	.byte	0,58,15,59,15,57,15,73,19,0,0,9,5,0,3,8,58,15,59,15,57,15,73,19,0,0,10,24,0,58,15,59,15,57,15,0,0,11,46
+	.byte	1,3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0,12,19,1,3,8,58,15,59,15,57,15,11,15,0,0,13,13,0,3
+	.byte	8,73,19,11,15,56,9,0,0,14,4,1,3,8,58,15,59,15,57,15,11,15,0,0,15,40,0,3,8,28,13,0,0,16,19,0,3,8,58,15
+	.byte	59,15,57,15,60,12,0,0,17,21,1,73,19,54,15,39,12,0,0,18,5,0,73,19,0,0,19,22,0,3,8,58,15,59,15,57,15,73
+	.byte	19,0,0,20,21,1,54,15,39,12,0,0,21,46,0,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,22,46,0
+	.byte	3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0,23,1,1,11,15,73,19,0,0,24,33,0,47,15,0,0,25,19,1,58
+	.byte	15,59,15,57,15,11,15,0,0,26,46,0,3,8,58,15,59,15,57,15,54,15,63,12,60,12,0,0,27,21,0,54,15,0,0,28,52,0
+	.byte	3,8,58,15,59,15,57,15,73,19,63,12,60,12,0,0,29,23,1,58,15,59,15,57,15,11,15,0,0,30,4,1,58,15,59,15,57
+	.byte	15,11,15,0,0,31,53,0,73,19,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L89:
+	.word	.L376-.L375
+.L375:
+	.half	3
+	.word	.L378-.L377
+.L377:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'C:\\Infineon\\AURIX-Studio-1.10.10\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Libraries\\iLLD\\TC38A\\Tricore\\Cpu\\Std',0,0
+	.byte	'string.h',0,1,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\port\\\\include\\arch\\cc.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\mem.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\pbuf.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\tcp.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\ip4_addr.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\tcpbase.h',0
+	.byte	0,0,0
+	.byte	'..\\MPC_sub.h',0,0,0,0
+	.byte	'../Echo.c',0,0,0,0
+	.byte	'Platform_Types.h',0,2,0,0
+	.byte	'Ifx_Types.h',0,2,0,0
+	.byte	'stdint.h',0,1,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\err.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\ip_addr.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\netif.h',0
+	.byte	0,0,0
+	.byte	'C:\\\\Users\\\\user\\\\AURIX-v1.10.10-workspace\\\\TCP\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include\\lwip\\prot\\ip4.h',0
+	.byte	0,0,0
+	.byte	'stdio.h',0,1,0,0
+	.byte	'..\\rtwtypes.h',0,0,0,0
+	.byte	'..\\rtw_continuous.h',0,0,0,0
+	.byte	'..\\rtw_solver.h',0,0,0,0,0
+.L378:
+.L376:
+	.sdecl	'.debug_info',debug,cluster('echoInit')
+	.sect	'.debug_info'
+.L90:
+	.word	240
+	.half	3
+	.word	.L91
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L93,.L92
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoInit',0,1,92,6,1,1,1
+	.word	.L67,.L168,.L66
+	.byte	4
+	.word	.L67,.L168
+	.byte	5
+	.byte	'a',0,1,94,9
+	.word	.L169,.L170
+	.byte	4
+	.word	.L171,.L4
+	.byte	5
+	.byte	'err',0,1,98,15
+	.word	.L172,.L173
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoInit')
+	.sect	'.debug_abbrev'
+.L91:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoInit')
+	.sect	'.debug_line'
+.L92:
+	.word	.L380-.L379
+.L379:
+	.half	3
+	.word	.L382-.L381
+.L381:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L382:
+	.byte	5,5,7,0,5,2
+	.word	.L67
+	.byte	3,222,0,1,5,24,9
+	.half	.L383-.L67
+	.byte	1,5,15,9
+	.half	.L384-.L383
+	.byte	1,5,9,9
+	.half	.L385-.L384
+	.byte	3,1,1,5,5,9
+	.half	.L386-.L385
+	.byte	1,5,30,7,9
+	.half	.L171-.L386
+	.byte	3,2,1,5,41,9
+	.half	.L387-.L171
+	.byte	1,5,54,9
+	.half	.L388-.L387
+	.byte	1,5,9,9
+	.half	.L252-.L388
+	.byte	3,1,1,5,13,7,9
+	.half	.L389-.L252
+	.byte	3,2,1,5,25,9
+	.half	.L390-.L389
+	.byte	1,5,23,9
+	.half	.L253-.L390
+	.byte	1,5,24,9
+	.half	.L391-.L253
+	.byte	3,1,1,5,35,9
+	.half	.L392-.L391
+	.byte	1,5,46,9
+	.half	.L393-.L392
+	.byte	3,127,1,5,13,9
+	.half	.L5-.L393
+	.byte	3,6,1,5,9,9
+	.half	.L4-.L5
+	.byte	3,126,1,9
+	.half	.L13-.L4
+	.byte	3,7,1,5,1,9
+	.half	.L12-.L13
+	.byte	3,2,1,7,9
+	.half	.L94-.L12
+	.byte	0,1,1
+.L380:
+	.sdecl	'.debug_ranges',debug,cluster('echoInit')
+	.sect	'.debug_ranges'
+.L93:
+	.word	-1,.L67,0,.L94-.L67,0,0
+	.sdecl	'.debug_info',debug,cluster('echoAccept')
+	.sect	'.debug_info'
+.L95:
+	.word	301
+	.half	3
+	.word	.L96
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L98,.L97
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoAccept',0,1,121,7
+	.word	.L172
+	.byte	1,1,1
+	.word	.L71,.L174,.L70
+	.byte	4
+	.byte	'arg',0,1,121,24
+	.word	.L175,.L176
+	.byte	4
+	.byte	'newPcb',0,1,121,37
+	.word	.L177,.L178
+	.byte	4
+	.byte	'err',0,1,121,51
+	.word	.L172,.L179
+	.byte	5
+	.word	.L71,.L174
+	.byte	5
+	.word	.L180,.L174
+	.byte	6
+	.byte	'retErr',0,1,126,11
+	.word	.L172,.L181
+	.byte	6
+	.byte	'es',0,1,127,18
+	.word	.L182,.L183
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoAccept')
+	.sect	'.debug_abbrev'
+.L96:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoAccept')
+	.sect	'.debug_line'
+.L97:
+	.word	.L395-.L394
+.L394:
+	.half	3
+	.word	.L397-.L396
+.L396:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L397:
+	.byte	5,7,7,0,5,2
+	.word	.L71
+	.byte	3,248,0,1,5,49,9
+	.half	.L180-.L71
+	.byte	3,6,1,5,21,9
+	.half	.L255-.L180
+	.byte	1,5,5,9
+	.half	.L258-.L255
+	.byte	3,1,1,5,9,7,9
+	.half	.L398-.L258
+	.byte	3,2,1,5,22,9
+	.half	.L399-.L398
+	.byte	1,5,21,9
+	.half	.L400-.L399
+	.byte	3,1,1,5,19,9
+	.half	.L401-.L400
+	.byte	1,5,17,9
+	.half	.L402-.L401
+	.byte	3,1,1,9
+	.half	.L403-.L402
+	.byte	3,1,1,5,15,9
+	.half	.L404-.L403
+	.byte	1,5,18,9
+	.half	.L405-.L404
+	.byte	3,2,1,5,27,9
+	.half	.L406-.L405
+	.byte	1,5,32,9
+	.half	.L407-.L406
+	.byte	1,5,18,9
+	.half	.L408-.L407
+	.byte	3,1,1,5,28,9
+	.half	.L409-.L408
+	.byte	1,5,33,9
+	.half	.L410-.L409
+	.byte	1,5,34,9
+	.half	.L411-.L410
+	.byte	3,5,1,5,32,9
+	.half	.L412-.L411
+	.byte	1,5,25,9
+	.half	.L413-.L412
+	.byte	3,2,1,5,26,9
+	.half	.L260-.L413
+	.byte	3,1,1,9
+	.half	.L263-.L260
+	.byte	3,1,1,5,25,9
+	.half	.L265-.L263
+	.byte	3,1,1,5,26,9
+	.half	.L267-.L265
+	.byte	3,1,1,5,36,9
+	.half	.L414-.L267
+	.byte	1,5,16,9
+	.half	.L269-.L414
+	.byte	3,3,1,5,24,9
+	.half	.L270-.L269
+	.byte	3,108,1,5,16,9
+	.half	.L21-.L270
+	.byte	3,25,1,5,5,9
+	.half	.L22-.L21
+	.byte	3,2,1,5,1,9
+	.half	.L23-.L22
+	.byte	3,1,1,7,9
+	.half	.L99-.L23
+	.byte	0,1,1
+.L395:
+	.sdecl	'.debug_ranges',debug,cluster('echoAccept')
+	.sect	'.debug_ranges'
+.L98:
+	.word	-1,.L71,0,.L99-.L71,0,0
+	.sdecl	'.debug_info',debug,cluster('echoRecv')
+	.sect	'.debug_info'
+.L100:
+	.word	345
+	.half	3
+	.word	.L101
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L103,.L102
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoRecv',0,1,163,1,7
+	.word	.L172
+	.byte	1,1,1
+	.word	.L73,.L184,.L72
+	.byte	4
+	.byte	'arg',0,1,163,1,23
+	.word	.L175,.L185
+	.byte	4
+	.byte	'tpcb',0,1,163,1,36
+	.word	.L177,.L186
+	.byte	4
+	.byte	'p',0,1,163,1,48
+	.word	.L187,.L188
+	.byte	4
+	.byte	'err',0,1,163,1,57
+	.word	.L172,.L189
+	.byte	5
+	.word	.L73,.L184
+	.byte	5
+	.word	.L190,.L184
+	.byte	6
+	.byte	'retErr',0,1,166,1,11
+	.word	.L172,.L191
+	.byte	6
+	.byte	'es',0,1,167,1,18
+	.word	.L182,.L192
+	.byte	5
+	.word	.L34,.L35
+	.byte	6
+	.byte	'ptr',0,1,211,1,19
+	.word	.L187,.L193
+	.byte	0,0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoRecv')
+	.sect	'.debug_abbrev'
+.L101:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoRecv')
+	.sect	'.debug_line'
+.L102:
+	.word	.L416-.L415
+.L415:
+	.half	3
+	.word	.L418-.L417
+.L417:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L418:
+	.byte	5,7,7,0,5,2
+	.word	.L73
+	.byte	3,162,1,1,5,5,9
+	.half	.L277-.L73
+	.byte	3,2,1,5,17,9
+	.half	.L419-.L277
+	.byte	1,5,5,9
+	.half	.L190-.L419
+	.byte	3,4,1,5,21,7,9
+	.half	.L420-.L190
+	.byte	3,2,1,5,19,9
+	.half	.L278-.L420
+	.byte	1,5,15,9
+	.half	.L421-.L278
+	.byte	3,1,1,5,9,9
+	.half	.L422-.L421
+	.byte	1,5,29,7,9
+	.half	.L423-.L422
+	.byte	3,2,1,5,32,9
+	.half	.L272-.L423
+	.byte	1,5,30,9
+	.half	.L25-.L272
+	.byte	3,4,1,5,28,9
+	.half	.L280-.L25
+	.byte	3,1,1,5,16,9
+	.half	.L26-.L280
+	.byte	3,2,1,5,24,9
+	.half	.L285-.L26
+	.byte	1,5,10,9
+	.half	.L24-.L285
+	.byte	3,2,1,5,9,7,9
+	.half	.L424-.L24
+	.byte	3,3,1,5,21,7,9
+	.half	.L425-.L424
+	.byte	3,2,1,5,19,9
+	.half	.L426-.L425
+	.byte	1,5,23,9
+	.half	.L427-.L426
+	.byte	3,1,1,5,21,9
+	.half	.L29-.L427
+	.byte	3,2,1,5,16,9
+	.half	.L28-.L29
+	.byte	3,2,1,5,10,9
+	.half	.L286-.L28
+	.byte	1,5,21,7,9
+	.half	.L428-.L286
+	.byte	3,2,1,5,19,9
+	.half	.L429-.L428
+	.byte	1,5,15,9
+	.half	.L430-.L429
+	.byte	3,1,1,5,26,9
+	.half	.L431-.L430
+	.byte	3,1,1,5,24,9
+	.half	.L288-.L431
+	.byte	3,1,1,5,16,9
+	.half	.L292-.L288
+	.byte	3,1,1,5,33,9
+	.half	.L294-.L292
+	.byte	3,124,1,5,16,9
+	.half	.L31-.L294
+	.byte	3,6,1,5,10,9
+	.half	.L432-.L31
+	.byte	1,5,15,7,9
+	.half	.L433-.L432
+	.byte	3,2,1,5,9,9
+	.half	.L434-.L433
+	.byte	1,5,19,7,9
+	.half	.L435-.L434
+	.byte	3,2,1,5,30,9
+	.half	.L436-.L435
+	.byte	3,1,1,5,28,9
+	.half	.L295-.L436
+	.byte	3,1,1,5,22,9
+	.half	.L299-.L295
+	.byte	3,126,1,5,27,9
+	.half	.L34-.L299
+	.byte	3,6,1,5,29,9
+	.half	.L302-.L34
+	.byte	3,1,1,5,16,9
+	.half	.L35-.L302
+	.byte	3,2,1,5,24,9
+	.half	.L303-.L35
+	.byte	1,5,27,9
+	.half	.L33-.L303
+	.byte	3,4,1,5,17,9
+	.half	.L305-.L33
+	.byte	3,1,1,5,15,9
+	.half	.L437-.L305
+	.byte	1,5,19,9
+	.half	.L438-.L437
+	.byte	3,1,1,5,16,9
+	.half	.L308-.L438
+	.byte	3,1,1,5,5,9
+	.half	.L27-.L308
+	.byte	3,2,1,5,1,9
+	.half	.L37-.L27
+	.byte	3,1,1,7,9
+	.half	.L104-.L37
+	.byte	0,1,1
+.L416:
+	.sdecl	'.debug_ranges',debug,cluster('echoRecv')
+	.sect	'.debug_ranges'
+.L103:
+	.word	-1,.L73,0,.L104-.L73,0,0
+	.sdecl	'.debug_info',debug,cluster('echoError')
+	.sect	'.debug_info'
+.L105:
+	.word	262
+	.half	3
+	.word	.L106
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L108,.L107
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoError',0,1,227,1,6,1,1,1
+	.word	.L75,.L194,.L74
+	.byte	4
+	.byte	'arg',0,1,227,1,22
+	.word	.L175,.L195
+	.byte	4
+	.byte	'err',0,1,227,1,33
+	.word	.L172,.L196
+	.byte	5
+	.word	.L75,.L194
+	.byte	5
+	.word	.L75,.L194
+	.byte	6
+	.byte	'es',0,1,231,1,18
+	.word	.L182,.L197
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoError')
+	.sect	'.debug_abbrev'
+.L106:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoError')
+	.sect	'.debug_line'
+.L107:
+	.word	.L440-.L439
+.L439:
+	.half	3
+	.word	.L442-.L441
+.L441:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L442:
+	.byte	5,5,7,0,5,2
+	.word	.L75
+	.byte	3,232,1,1,5,18,7,9
+	.half	.L443-.L75
+	.byte	3,2,1,5,1,9
+	.half	.L38-.L443
+	.byte	3,2,1,7,9
+	.half	.L109-.L38
+	.byte	0,1,1
+.L440:
+	.sdecl	'.debug_ranges',debug,cluster('echoError')
+	.sect	'.debug_ranges'
+.L108:
+	.word	-1,.L75,0,.L109-.L75,0,0
+	.sdecl	'.debug_info',debug,cluster('echoPoll')
+	.sect	'.debug_info'
+.L110:
+	.word	276
+	.half	3
+	.word	.L111
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L113,.L112
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoPoll',0,1,242,1,7
+	.word	.L172
+	.byte	1,1,1
+	.word	.L77,.L198,.L76
+	.byte	4
+	.byte	'arg',0,1,242,1,22
+	.word	.L175,.L199
+	.byte	4
+	.byte	'tpcb',0,1,242,1,35
+	.word	.L177,.L200
+	.byte	5
+	.word	.L77,.L198
+	.byte	6
+	.byte	'retErr',0,1,244,1,11
+	.word	.L172,.L201
+	.byte	6
+	.byte	'es',0,1,245,1,18
+	.word	.L182,.L202
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoPoll')
+	.sect	'.debug_abbrev'
+.L111:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoPoll')
+	.sect	'.debug_line'
+.L112:
+	.word	.L445-.L444
+.L444:
+	.half	3
+	.word	.L447-.L446
+.L446:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L447:
+	.byte	5,7,7,0,5,2
+	.word	.L77
+	.byte	3,241,1,1,5,5,9
+	.half	.L312-.L77
+	.byte	3,5,1,5,15,7,9
+	.half	.L448-.L312
+	.byte	3,2,1,5,13,9
+	.half	.L449-.L448
+	.byte	1,5,15,7,9
+	.half	.L450-.L449
+	.byte	3,1,1,5,36,9
+	.half	.L451-.L450
+	.byte	1,5,30,7,9
+	.half	.L40-.L451
+	.byte	3,2,1,5,28,9
+	.half	.L313-.L40
+	.byte	3,1,1,5,33,9
+	.half	.L316-.L313
+	.byte	3,127,1,5,19,9
+	.half	.L41-.L316
+	.byte	3,5,1,5,13,9
+	.half	.L452-.L41
+	.byte	1,5,33,7,9
+	.half	.L453-.L452
+	.byte	3,2,1,5,16,9
+	.half	.L42-.L453
+	.byte	3,3,1,5,24,9
+	.half	.L320-.L42
+	.byte	1,5,19,9
+	.half	.L39-.L320
+	.byte	3,4,1,5,16,9
+	.half	.L322-.L39
+	.byte	3,1,1,5,5,9
+	.half	.L44-.L322
+	.byte	3,2,1,5,1,9
+	.half	.L45-.L44
+	.byte	3,1,1,7,9
+	.half	.L114-.L45
+	.byte	0,1,1
+.L445:
+	.sdecl	'.debug_ranges',debug,cluster('echoPoll')
+	.sect	'.debug_ranges'
+.L113:
+	.word	-1,.L77,0,.L114-.L77,0,0
+	.sdecl	'.debug_info',debug,cluster('echoSent')
+	.sect	'.debug_info'
+.L115:
+	.word	283
+	.half	3
+	.word	.L116
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L118,.L117
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoSent',0,1,148,2,7
+	.word	.L172
+	.byte	1,1,1
+	.word	.L79,.L203,.L78
+	.byte	4
+	.byte	'arg',0,1,148,2,22
+	.word	.L175,.L204
+	.byte	4
+	.byte	'tpcb',0,1,148,2,35
+	.word	.L177,.L205
+	.byte	4
+	.byte	'len',0,1,148,2,47
+	.word	.L206,.L207
+	.byte	5
+	.word	.L79,.L203
+	.byte	5
+	.word	.L208,.L203
+	.byte	6
+	.byte	'es',0,1,152,2,18
+	.word	.L182,.L209
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoSent')
+	.sect	'.debug_abbrev'
+.L116:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoSent')
+	.sect	'.debug_line'
+.L117:
+	.word	.L455-.L454
+.L454:
+	.half	3
+	.word	.L457-.L456
+.L456:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L457:
+	.byte	5,7,7,0,5,2
+	.word	.L79
+	.byte	3,147,2,1,5,11,9
+	.half	.L208-.L79
+	.byte	3,6,1,5,5,9
+	.half	.L458-.L208
+	.byte	1,5,26,7,9
+	.half	.L459-.L458
+	.byte	3,2,1,5,24,9
+	.half	.L324-.L459
+	.byte	3,1,1,5,29,9
+	.half	.L328-.L324
+	.byte	3,127,1,5,15,9
+	.half	.L46-.L328
+	.byte	3,5,1,5,9,9
+	.half	.L460-.L46
+	.byte	1,5,29,7,9
+	.half	.L461-.L460
+	.byte	3,2,1,5,12,9
+	.half	.L47-.L461
+	.byte	3,3,1,5,5,9
+	.half	.L462-.L47
+	.byte	1,5,1,9
+	.half	.L49-.L462
+	.byte	3,1,1,7,9
+	.half	.L119-.L49
+	.byte	0,1,1
+.L455:
+	.sdecl	'.debug_ranges',debug,cluster('echoSent')
+	.sect	'.debug_ranges'
+.L118:
+	.word	-1,.L79,0,.L119-.L79,0,0
+	.sdecl	'.debug_info',debug,cluster('echoSend')
+	.sect	'.debug_info'
+.L120:
+	.word	284
+	.half	3
+	.word	.L121
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L123,.L122
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoSend',0,1,172,2,6,1,1,1
+	.word	.L81,.L210,.L80
+	.byte	4
+	.byte	'tpcb',0,1,172,2,23
+	.word	.L177,.L211
+	.byte	4
+	.byte	'es',0,1,172,2,42
+	.word	.L182,.L212
+	.byte	5
+	.word	.L81,.L210
+	.byte	6
+	.byte	'wrErr',0,1,174,2,11
+	.word	.L172,.L213
+	.byte	5
+	.word	.L52,.L210
+	.byte	6
+	.byte	'buffer',0,1,186,2,14
+	.word	.L214,.L215
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoSend')
+	.sect	'.debug_abbrev'
+.L121:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoSend')
+	.sect	'.debug_line'
+.L122:
+	.word	.L464-.L463
+.L463:
+	.half	3
+	.word	.L466-.L465
+.L465:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L466:
+	.byte	5,6,7,0,5,2
+	.word	.L81
+	.byte	3,171,2,1,5,17,9
+	.half	.L334-.L81
+	.byte	3,2,1,5,10,9
+	.half	.L335-.L334
+	.byte	3,1,1,5,5,9
+	.half	.L467-.L335
+	.byte	1,5,9,7,9
+	.half	.L468-.L467
+	.byte	3,2,1,5,10,9
+	.half	.L50-.L468
+	.byte	3,3,1,5,5,9
+	.half	.L469-.L50
+	.byte	1,5,9,7,9
+	.half	.L470-.L469
+	.byte	3,2,1,5,35,9
+	.half	.L52-.L470
+	.byte	3,4,1,5,40,9
+	.half	.L332-.L52
+	.byte	3,2,1,5,58,9
+	.half	.L471-.L332
+	.byte	1,5,11,9
+	.half	.L333-.L471
+	.byte	1,5,5,9
+	.half	.L472-.L333
+	.byte	3,1,1,5,34,7,9
+	.half	.L473-.L472
+	.byte	3,2,1,5,32,9
+	.half	.L474-.L473
+	.byte	1,5,1,9
+	.half	.L51-.L474
+	.byte	3,2,1,7,9
+	.half	.L124-.L51
+	.byte	0,1,1
+.L464:
+	.sdecl	'.debug_ranges',debug,cluster('echoSend')
+	.sect	'.debug_ranges'
+.L123:
+	.word	-1,.L81,0,.L124-.L81,0,0
+	.sdecl	'.debug_info',debug,cluster('echoUnpack')
+	.sect	'.debug_info'
+.L125:
+	.word	480
+	.half	3
+	.word	.L126
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L128,.L127
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoUnpack',0,1,197,2,6,1,1,1
+	.word	.L83,.L216,.L82
+	.byte	4
+	.byte	'tpcb',0,1,197,2,25
+	.word	.L177,.L217
+	.byte	4
+	.byte	'es',0,1,197,2,44
+	.word	.L182,.L218
+	.byte	5
+	.word	.L83,.L216
+	.byte	6
+	.byte	'ptr',0,1,199,2,13
+	.word	.L187,.L219
+	.byte	5
+	.word	.L220,.L55
+	.byte	6
+	.byte	'packetData',0,1,214,2,19
+	.word	.L221,.L222
+	.byte	6
+	.byte	'totalDoubles',0,1,215,2,18
+	.word	.L206,.L223
+	.byte	6
+	.byte	'processedDoubles',0,1,216,2,18
+	.word	.L206,.L224
+	.byte	5
+	.word	.L58,.L57
+	.byte	6
+	.byte	'available',0,1,221,2,22
+	.word	.L206,.L225
+	.byte	6
+	.byte	'remaining',0,1,222,2,22
+	.word	.L206,.L226
+	.byte	6
+	.byte	'toReceive',0,1,223,2,22
+	.word	.L206,.L227
+	.byte	0,5
+	.word	.L228,.L55
+	.byte	6
+	.byte	'plen',0,1,138,3,17
+	.word	.L206,.L229
+	.byte	5
+	.word	.L64,.L55
+	.byte	6
+	.byte	'freed',0,1,144,3,16
+	.word	.L230,.L231
+	.byte	0,0,0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoUnpack')
+	.sect	'.debug_abbrev'
+.L126:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoUnpack')
+	.sect	'.debug_line'
+.L127:
+	.word	.L476-.L475
+.L475:
+	.half	3
+	.word	.L478-.L477
+.L477:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L478:
+	.byte	5,6,7,0,5,2
+	.word	.L83
+	.byte	3,196,2,1,5,7,9
+	.half	.L338-.L83
+	.byte	3,4,1,5,21,9
+	.half	.L479-.L338
+	.byte	1,5,29,9
+	.half	.L480-.L479
+	.byte	3,2,1,5,11,9
+	.half	.L56-.L480
+	.byte	3,2,1,5,25,9
+	.half	.L481-.L56
+	.byte	1,5,19,9
+	.half	.L482-.L481
+	.byte	3,1,1,5,11,9
+	.half	.L339-.L482
+	.byte	3,2,1,5,29,9
+	.half	.L483-.L339
+	.byte	1,5,25,9
+	.half	.L484-.L483
+	.byte	1,5,11,9
+	.half	.L485-.L484
+	.byte	3,1,1,5,25,9
+	.half	.L486-.L485
+	.byte	1,5,20,9
+	.half	.L487-.L486
+	.byte	1,5,11,9
+	.half	.L488-.L487
+	.byte	3,1,1,5,29,9
+	.half	.L489-.L488
+	.byte	1,5,37,9
+	.half	.L490-.L489
+	.byte	1,5,35,9
+	.half	.L491-.L490
+	.byte	1,5,24,9
+	.half	.L492-.L491
+	.byte	1,5,11,9
+	.half	.L493-.L492
+	.byte	3,1,1,5,28,9
+	.half	.L494-.L493
+	.byte	1,5,44,9
+	.half	.L495-.L494
+	.byte	1,5,42,9
+	.half	.L496-.L495
+	.byte	1,5,26,9
+	.half	.L497-.L496
+	.byte	1,5,44,9
+	.half	.L220-.L497
+	.byte	3,3,1,5,36,9
+	.half	.L340-.L220
+	.byte	3,1,1,5,44,9
+	.half	.L498-.L340
+	.byte	1,5,42,9
+	.half	.L499-.L498
+	.byte	1,5,35,9
+	.half	.L341-.L499
+	.byte	3,1,1,5,49,9
+	.half	.L343-.L341
+	.byte	3,3,1,5,40,9
+	.half	.L58-.L343
+	.byte	3,2,1,5,36,9
+	.half	.L500-.L58
+	.byte	1,5,47,9
+	.half	.L345-.L500
+	.byte	3,1,1,5,34,9
+	.half	.L347-.L345
+	.byte	3,1,1,5,70,7,9
+	.half	.L501-.L347
+	.byte	1,5,58,9
+	.half	.L59-.L501
+	.byte	1,5,15,9
+	.half	.L60-.L59
+	.byte	3,2,1,5,19,7,9
+	.half	.L502-.L60
+	.byte	3,1,1,5,34,9
+	.half	.L346-.L502
+	.byte	1,5,39,9
+	.half	.L503-.L346
+	.byte	3,3,1,5,36,9
+	.half	.L504-.L503
+	.byte	1,5,37,9
+	.half	.L505-.L504
+	.byte	3,1,1,5,36,9
+	.half	.L506-.L505
+	.byte	3,1,1,5,21,9
+	.half	.L507-.L506
+	.byte	3,2,1,5,42,9
+	.half	.L508-.L507
+	.byte	1,5,36,9
+	.half	.L509-.L508
+	.byte	3,1,1,5,19,9
+	.half	.L348-.L509
+	.byte	3,1,1,5,33,9
+	.half	.L510-.L348
+	.byte	1,5,19,9
+	.half	.L511-.L510
+	.byte	3,1,1,5,33,9
+	.half	.L512-.L511
+	.byte	1,5,29,9
+	.half	.L513-.L512
+	.byte	1,5,25,9
+	.half	.L514-.L513
+	.byte	3,3,1,5,19,9
+	.half	.L515-.L514
+	.byte	1,5,23,7,9
+	.half	.L516-.L515
+	.byte	3,1,1,5,36,9
+	.half	.L517-.L516
+	.byte	1,5,23,9
+	.half	.L518-.L517
+	.byte	3,3,1,5,52,9
+	.half	.L519-.L518
+	.byte	1,5,41,9
+	.half	.L520-.L519
+	.byte	1,5,23,9
+	.half	.L521-.L520
+	.byte	3,1,1,5,50,9
+	.half	.L522-.L521
+	.byte	1,5,39,9
+	.half	.L523-.L522
+	.byte	1,5,23,9
+	.half	.L524-.L523
+	.byte	3,1,1,5,56,9
+	.half	.L525-.L524
+	.byte	1,5,45,9
+	.half	.L526-.L525
+	.byte	1,5,23,9
+	.half	.L527-.L526
+	.byte	3,1,1,5,48,9
+	.half	.L528-.L527
+	.byte	1,5,37,9
+	.half	.L529-.L528
+	.byte	1,5,23,9
+	.half	.L530-.L529
+	.byte	3,1,1,5,49,9
+	.half	.L531-.L530
+	.byte	1,5,38,9
+	.half	.L532-.L531
+	.byte	1,5,35,9
+	.half	.L533-.L532
+	.byte	3,2,1,5,39,9
+	.half	.L534-.L533
+	.byte	3,2,1,5,48,9
+	.half	.L535-.L534
+	.byte	1,5,37,9
+	.half	.L536-.L535
+	.byte	1,5,39,9
+	.half	.L537-.L536
+	.byte	3,1,1,5,48,9
+	.half	.L538-.L537
+	.byte	1,5,37,9
+	.half	.L539-.L538
+	.byte	1,5,39,9
+	.half	.L540-.L539
+	.byte	3,1,1,5,48,9
+	.half	.L541-.L540
+	.byte	1,5,37,9
+	.half	.L542-.L541
+	.byte	1,5,39,9
+	.half	.L543-.L542
+	.byte	3,1,1,5,48,9
+	.half	.L544-.L543
+	.byte	1,5,37,9
+	.half	.L545-.L544
+	.byte	1,5,38,9
+	.half	.L546-.L545
+	.byte	3,3,1,5,48,9
+	.half	.L350-.L546
+	.byte	3,3,1,5,46,9
+	.half	.L547-.L350
+	.byte	1,5,49,9
+	.half	.L57-.L547
+	.byte	3,87,1,5,27,7,9
+	.half	.L228-.L57
+	.byte	3,47,1,5,22,9
+	.half	.L342-.L228
+	.byte	3,1,1,5,17,9
+	.half	.L548-.L342
+	.byte	1,9
+	.half	.L549-.L548
+	.byte	3,1,1,5,11,9
+	.half	.L550-.L549
+	.byte	1,5,26,7,9
+	.half	.L551-.L550
+	.byte	3,1,1,5,33,9
+	.half	.L64-.L551
+	.byte	3,5,1,5,31,9
+	.half	.L353-.L64
+	.byte	3,1,1,5,28,7,9
+	.half	.L552-.L353
+	.byte	3,2,1,5,17,9
+	.half	.L55-.L552
+	.byte	3,182,127,1,5,29,9
+	.half	.L553-.L55
+	.byte	1,5,1,7,9
+	.half	.L554-.L553
+	.byte	3,204,0,1,7,9
+	.half	.L129-.L554
+	.byte	0,1,1
+.L476:
+	.sdecl	'.debug_ranges',debug,cluster('echoUnpack')
+	.sect	'.debug_ranges'
+.L128:
+	.word	-1,.L83,0,.L129-.L83,0,0
+	.sdecl	'.debug_info',debug,cluster('echoClose')
+	.sect	'.debug_info'
+.L130:
+	.word	235
+	.half	3
+	.word	.L131
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L133,.L132
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'echoClose',0,1,154,3,6,1,1,1
+	.word	.L85,.L232,.L84
+	.byte	4
+	.byte	'tpcb',0,1,154,3,24
+	.word	.L177,.L233
+	.byte	4
+	.byte	'es',0,1,154,3,43
+	.word	.L182,.L234
+	.byte	5
+	.word	.L85,.L232
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('echoClose')
+	.sect	'.debug_abbrev'
+.L131:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('echoClose')
+	.sect	'.debug_line'
+.L132:
+	.word	.L556-.L555
+.L555:
+	.half	3
+	.word	.L558-.L557
+.L557:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L558:
+	.byte	5,6,7,0,5,2
+	.word	.L85
+	.byte	3,153,3,1,5,19,9
+	.half	.L359-.L85
+	.byte	3,2,1,5,20,9
+	.half	.L357-.L359
+	.byte	3,1,1,9
+	.half	.L361-.L357
+	.byte	3,1,1,5,19,9
+	.half	.L363-.L361
+	.byte	3,1,1,5,20,9
+	.half	.L365-.L363
+	.byte	3,1,1,5,26,9
+	.half	.L559-.L365
+	.byte	1,5,5,9
+	.half	.L367-.L559
+	.byte	3,2,1,5,18,7,9
+	.half	.L560-.L367
+	.byte	3,2,1,5,15,9
+	.half	.L65-.L560
+	.byte	3,2,1,5,1,9
+	.half	.L370-.L65
+	.byte	3,1,1,7,9
+	.half	.L134-.L370
+	.byte	0,1,1
+.L556:
+	.sdecl	'.debug_ranges',debug,cluster('echoClose')
+	.sect	'.debug_ranges'
+.L133:
+	.word	-1,.L85,0,.L134-.L85,0,0
+	.sdecl	'.debug_info',debug,cluster('tmp_connected_fn')
+	.sect	'.debug_info'
+.L135:
+	.word	260
+	.half	3
+	.word	.L136
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1
+	.word	.L138,.L137
+	.byte	2
+	.word	.L86
+	.byte	3
+	.byte	'tmp_connected_fn',0,1,115,7
+	.word	.L172
+	.byte	1,1,1
+	.word	.L69,.L235,.L68
+	.byte	4
+	.byte	'arg',0,1,115,30
+	.word	.L175,.L236
+	.byte	4
+	.byte	'tpcb',0,1,115,51
+	.word	.L237,.L238
+	.byte	4
+	.byte	'err',0,1,115,63
+	.word	.L172,.L239
+	.byte	5
+	.word	.L69,.L235
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('tmp_connected_fn')
+	.sect	'.debug_abbrev'
+.L136:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('tmp_connected_fn')
+	.sect	'.debug_line'
+.L137:
+	.word	.L562-.L561
+.L561:
+	.half	3
+	.word	.L564-.L563
+.L563:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../Echo.c',0,0,0,0,0
+.L564:
+	.byte	5,12,7,0,5,2
+	.word	.L69
+	.byte	3,243,0,1,5,5,9
+	.half	.L565-.L69
+	.byte	1,5,1,9
+	.half	.L20-.L565
+	.byte	3,1,1,7,9
+	.half	.L139-.L20
+	.byte	0,1,1
+.L562:
+	.sdecl	'.debug_ranges',debug,cluster('tmp_connected_fn')
+	.sect	'.debug_ranges'
+.L138:
+	.word	-1,.L69,0,.L139-.L69,0,0
+	.sdecl	'.debug_info',debug,cluster('g_echoPcb')
+	.sect	'.debug_info'
+.L140:
+	.word	178
+	.half	3
+	.word	.L141
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_echoPcb',0,9,49,10
+	.word	.L177
+	.byte	1,5,3
+	.word	g_echoPcb
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_echoPcb')
+	.sect	'.debug_abbrev'
+.L141:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_debugSession')
+	.sect	'.debug_info'
+.L142:
+	.word	183
+	.half	3
+	.word	.L143
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_debugSession',0,9,50,15
+	.word	.L182
+	.byte	1,5,3
+	.word	g_debugSession
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_debugSession')
+	.sect	'.debug_abbrev'
+.L143:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_tcpAccepted')
+	.sect	'.debug_info'
+.L144:
+	.word	182
+	.half	3
+	.word	.L145
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_tcpAccepted',0,9,55,18
+	.word	.L240
+	.byte	1,5,3
+	.word	g_tcpAccepted
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_tcpAccepted')
+	.sect	'.debug_abbrev'
+.L145:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_recvCalled')
+	.sect	'.debug_info'
+.L146:
+	.word	181
+	.half	3
+	.word	.L147
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_recvCalled',0,9,56,18
+	.word	.L241
+	.byte	1,5,3
+	.word	g_recvCalled
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_recvCalled')
+	.sect	'.debug_abbrev'
+.L147:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_unpackCalled')
+	.sect	'.debug_info'
+.L148:
+	.word	183
+	.half	3
+	.word	.L149
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_unpackCalled',0,9,57,18
+	.word	.L242
+	.byte	1,5,3
+	.word	g_unpackCalled
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_unpackCalled')
+	.sect	'.debug_abbrev'
+.L149:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_whileEntered')
+	.sect	'.debug_info'
+.L150:
+	.word	183
+	.half	3
+	.word	.L151
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_whileEntered',0,9,58,18
+	.word	.L243
+	.byte	1,5,3
+	.word	g_whileEntered
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_whileEntered')
+	.sect	'.debug_abbrev'
+.L151:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_ifConditionOK')
+	.sect	'.debug_info'
+.L152:
+	.word	184
+	.half	3
+	.word	.L153
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_ifConditionOK',0,9,59,18
+	.word	.L244
+	.byte	1,5,3
+	.word	g_ifConditionOK
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_ifConditionOK')
+	.sect	'.debug_abbrev'
+.L153:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_dataReceived')
+	.sect	'.debug_info'
+.L154:
+	.word	183
+	.half	3
+	.word	.L155
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_dataReceived',0,9,60,18
+	.word	.L245
+	.byte	1,5,3
+	.word	g_dataReceived
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_dataReceived')
+	.sect	'.debug_abbrev'
+.L155:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_mpcExecuted')
+	.sect	'.debug_info'
+.L156:
+	.word	182
+	.half	3
+	.word	.L157
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_mpcExecuted',0,9,61,18
+	.word	.L246
+	.byte	1,5,3
+	.word	g_mpcExecuted
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_mpcExecuted')
+	.sect	'.debug_abbrev'
+.L157:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_lastPos')
+	.sect	'.debug_info'
+.L158:
+	.word	178
+	.half	3
+	.word	.L159
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_lastPos',0,9,62,18
+	.word	.L247
+	.byte	1,5,3
+	.word	g_lastPos
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_lastPos')
+	.sect	'.debug_abbrev'
+.L159:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_nextFreePos')
+	.sect	'.debug_info'
+.L160:
+	.word	182
+	.half	3
+	.word	.L161
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_nextFreePos',0,9,63,18
+	.word	.L248
+	.byte	1,5,3
+	.word	g_nextFreePos
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_nextFreePos')
+	.sect	'.debug_abbrev'
+.L161:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_ptrLen')
+	.sect	'.debug_info'
+.L162:
+	.word	177
+	.half	3
+	.word	.L163
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_ptrLen',0,9,64,18
+	.word	.L249
+	.byte	1,5,3
+	.word	g_ptrLen
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_ptrLen')
+	.sect	'.debug_abbrev'
+.L163:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_floatCount')
+	.sect	'.debug_info'
+.L164:
+	.word	181
+	.half	3
+	.word	.L165
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_floatCount',0,9,65,18
+	.word	.L250
+	.byte	1,5,3
+	.word	g_floatCount
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_floatCount')
+	.sect	'.debug_abbrev'
+.L165:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('g_totalWouldBe')
+	.sect	'.debug_info'
+.L166:
+	.word	183
+	.half	3
+	.word	.L167
+	.byte	4,1
+	.byte	'../Echo.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\user\\AURIX-v1.10.10-workspace\\TCP\\Debug\\',0,12,1,2
+	.word	.L86
+	.byte	3
+	.byte	'g_totalWouldBe',0,9,66,18
+	.word	.L251
+	.byte	1,5,3
+	.word	g_totalWouldBe
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('g_totalWouldBe')
+	.sect	'.debug_abbrev'
+.L167:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('echoAccept')
+	.sect	'.debug_loc'
+.L176:
+	.word	-1,.L71,0,.L255-.L71
+	.half	1
+	.byte	100
+	.word	0,0
+.L70:
+	.word	-1,.L71,0,.L174-.L71
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L179:
+	.word	-1,.L71,0,.L256-.L71
+	.half	1
+	.byte	84
+	.word	0,0
+.L183:
+	.word	-1,.L71,.L255-.L71,.L257-.L71
+	.half	1
+	.byte	98
+	.word	.L258-.L71,.L174-.L71
+	.half	1
+	.byte	111
+	.word	.L261-.L71,.L260-.L71
+	.half	1
+	.byte	101
+	.word	.L21-.L71,.L22-.L71
+	.half	1
+	.byte	98
+	.word	0,0
+.L178:
+	.word	-1,.L71,0,.L255-.L71
+	.half	1
+	.byte	101
+	.word	.L180-.L71,.L174-.L71
+	.half	1
+	.byte	108
+	.word	.L259-.L71,.L260-.L71
+	.half	1
+	.byte	100
+	.word	.L262-.L71,.L263-.L71
+	.half	1
+	.byte	100
+	.word	.L264-.L71,.L265-.L71
+	.half	1
+	.byte	100
+	.word	.L266-.L71,.L267-.L71
+	.half	1
+	.byte	100
+	.word	.L268-.L71,.L269-.L71
+	.half	1
+	.byte	100
+	.word	0,0
+.L181:
+	.word	-1,.L71,.L270-.L71,.L21-.L71
+	.half	1
+	.byte	82
+	.word	.L22-.L71,.L174-.L71
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoClose')
+	.sect	'.debug_loc'
+.L84:
+	.word	-1,.L85,0,.L232-.L85
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L234:
+	.word	-1,.L85,0,.L356-.L85
+	.half	1
+	.byte	101
+	.word	.L359-.L85,.L232-.L85
+	.half	1
+	.byte	108
+	.word	.L368-.L85,.L65-.L85
+	.half	1
+	.byte	100
+	.word	0,0
+.L233:
+	.word	-1,.L85,0,.L357-.L85
+	.half	1
+	.byte	100
+	.word	.L358-.L85,.L232-.L85
+	.half	1
+	.byte	111
+	.word	.L360-.L85,.L361-.L85
+	.half	1
+	.byte	100
+	.word	.L362-.L85,.L363-.L85
+	.half	1
+	.byte	100
+	.word	.L364-.L85,.L365-.L85
+	.half	1
+	.byte	100
+	.word	.L366-.L85,.L367-.L85
+	.half	1
+	.byte	100
+	.word	.L369-.L85,.L370-.L85
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoError')
+	.sect	'.debug_loc'
+.L195:
+	.word	-1,.L75,0,.L38-.L75
+	.half	1
+	.byte	100
+	.word	0,0
+.L74:
+	.word	-1,.L75,0,.L194-.L75
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L196:
+	.word	-1,.L75,0,.L38-.L75
+	.half	1
+	.byte	84
+	.word	0,0
+.L197:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoInit')
+	.sect	'.debug_loc'
+.L170:
+	.word	0,0
+.L66:
+	.word	-1,.L67,0,.L168-.L67
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L173:
+	.word	-1,.L67,.L252-.L67,.L253-.L67
+	.half	1
+	.byte	82
+	.word	.L5-.L67,.L254-.L67
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoPoll')
+	.sect	'.debug_loc'
+.L199:
+	.word	-1,.L77,0,.L310-.L77
+	.half	1
+	.byte	100
+	.word	.L311-.L77,.L198-.L77
+	.half	1
+	.byte	111
+	.word	.L314-.L77,.L313-.L77
+	.half	1
+	.byte	101
+	.word	.L317-.L77,.L316-.L77
+	.half	1
+	.byte	101
+	.word	.L41-.L77,.L318-.L77
+	.half	1
+	.byte	100
+	.word	.L319-.L77,.L42-.L77
+	.half	1
+	.byte	101
+	.word	.L39-.L77,.L321-.L77
+	.half	1
+	.byte	100
+	.word	0,0
+.L76:
+	.word	-1,.L77,0,.L198-.L77
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L202:
+	.word	0,0
+.L201:
+	.word	-1,.L77,.L320-.L77,.L39-.L77
+	.half	1
+	.byte	82
+	.word	.L44-.L77,.L198-.L77
+	.half	1
+	.byte	82
+	.word	0,0
+.L200:
+	.word	-1,.L77,0,.L310-.L77
+	.half	1
+	.byte	101
+	.word	.L312-.L77,.L198-.L77
+	.half	1
+	.byte	108
+	.word	.L310-.L77,.L313-.L77
+	.half	1
+	.byte	100
+	.word	.L315-.L77,.L316-.L77
+	.half	1
+	.byte	100
+	.word	.L41-.L77,.L318-.L77
+	.half	1
+	.byte	101
+	.word	.L318-.L77,.L42-.L77
+	.half	1
+	.byte	100
+	.word	.L39-.L77,.L321-.L77
+	.half	1
+	.byte	101
+	.word	.L321-.L77,.L322-.L77
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoRecv')
+	.sect	'.debug_loc'
+.L185:
+	.word	-1,.L73,0,.L271-.L73
+	.half	1
+	.byte	100
+	.word	.L274-.L73,.L184-.L73
+	.half	1
+	.byte	111
+	.word	.L279-.L73,.L272-.L73
+	.half	1
+	.byte	101
+	.word	.L282-.L73,.L280-.L73
+	.half	1
+	.byte	101
+	.word	.L284-.L73,.L26-.L73
+	.half	1
+	.byte	101
+	.word	.L290-.L73,.L288-.L73
+	.half	1
+	.byte	101
+	.word	.L293-.L73,.L292-.L73
+	.half	1
+	.byte	101
+	.word	.L297-.L73,.L295-.L73
+	.half	1
+	.byte	101
+	.word	.L300-.L73,.L299-.L73
+	.half	1
+	.byte	101
+	.word	0,0
+.L72:
+	.word	-1,.L73,0,.L184-.L73
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L189:
+	.word	-1,.L73,0,.L272-.L73
+	.half	1
+	.byte	84
+	.word	.L277-.L73,.L278-.L73
+	.half	1
+	.byte	95
+	.word	.L25-.L73,.L280-.L73
+	.half	1
+	.byte	84
+	.word	.L285-.L73,.L286-.L73
+	.half	1
+	.byte	95
+	.word	.L24-.L73,.L29-.L73
+	.half	1
+	.byte	84
+	.word	.L28-.L73,.L288-.L73
+	.half	1
+	.byte	84
+	.word	.L294-.L73,.L31-.L73
+	.half	1
+	.byte	95
+	.word	.L31-.L73,.L295-.L73
+	.half	1
+	.byte	84
+	.word	.L34-.L73,.L35-.L73
+	.half	1
+	.byte	84
+	.word	.L303-.L73,.L33-.L73
+	.half	1
+	.byte	95
+	.word	.L33-.L73,.L304-.L73
+	.half	1
+	.byte	84
+	.word	.L27-.L73,.L184-.L73
+	.half	1
+	.byte	95
+	.word	.L309-.L73,.L184-.L73
+	.half	1
+	.byte	82
+	.word	0,0
+.L192:
+	.word	0,0
+.L188:
+	.word	-1,.L73,0,.L272-.L73
+	.half	1
+	.byte	102
+	.word	.L276-.L73,.L184-.L73
+	.half	1
+	.byte	109
+	.word	.L25-.L73,.L280-.L73
+	.half	1
+	.byte	102
+	.word	.L24-.L73,.L287-.L73
+	.half	1
+	.byte	102
+	.word	.L287-.L73,.L29-.L73
+	.half	1
+	.byte	100
+	.word	.L28-.L73,.L288-.L73
+	.half	1
+	.byte	102
+	.word	.L31-.L73,.L295-.L73
+	.half	1
+	.byte	102
+	.word	.L34-.L73,.L301-.L73
+	.half	1
+	.byte	102
+	.word	.L301-.L73,.L35-.L73
+	.half	1
+	.byte	101
+	.word	.L33-.L73,.L305-.L73
+	.half	1
+	.byte	102
+	.word	.L307-.L73,.L308-.L73
+	.half	1
+	.byte	100
+	.word	0,0
+.L193:
+	.word	-1,.L73,.L302-.L73,.L35-.L73
+	.half	1
+	.byte	100
+	.word	0,0
+.L191:
+	.word	0,0
+.L186:
+	.word	-1,.L73,0,.L273-.L73
+	.half	1
+	.byte	101
+	.word	.L275-.L73,.L184-.L73
+	.half	1
+	.byte	108
+	.word	.L273-.L73,.L272-.L73
+	.half	1
+	.byte	100
+	.word	.L25-.L73,.L281-.L73
+	.half	1
+	.byte	101
+	.word	.L281-.L73,.L280-.L73
+	.half	1
+	.byte	100
+	.word	.L283-.L73,.L26-.L73
+	.half	1
+	.byte	100
+	.word	.L24-.L73,.L29-.L73
+	.half	1
+	.byte	101
+	.word	.L28-.L73,.L289-.L73
+	.half	1
+	.byte	101
+	.word	.L289-.L73,.L288-.L73
+	.half	1
+	.byte	100
+	.word	.L291-.L73,.L292-.L73
+	.half	1
+	.byte	100
+	.word	.L31-.L73,.L296-.L73
+	.half	1
+	.byte	101
+	.word	.L296-.L73,.L295-.L73
+	.half	1
+	.byte	100
+	.word	.L298-.L73,.L299-.L73
+	.half	1
+	.byte	100
+	.word	.L34-.L73,.L301-.L73
+	.half	1
+	.byte	101
+	.word	.L33-.L73,.L306-.L73
+	.half	1
+	.byte	101
+	.word	.L306-.L73,.L305-.L73
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoSend')
+	.sect	'.debug_loc'
+.L215:
+	.word	-1,.L81,.L332-.L81,.L333-.L81
+	.half	1
+	.byte	101
+	.word	0,0
+.L80:
+	.word	-1,.L81,0,.L210-.L81
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L212:
+	.word	-1,.L81,0,.L332-.L81
+	.half	1
+	.byte	101
+	.word	.L334-.L81,.L210-.L81
+	.half	1
+	.byte	111
+	.word	0,0
+.L211:
+	.word	-1,.L81,0,.L333-.L81
+	.half	1
+	.byte	100
+	.word	0,0
+.L213:
+	.word	-1,.L81,.L335-.L81,.L51-.L81
+	.half	1
+	.byte	88
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoSent')
+	.sect	'.debug_loc'
+.L204:
+	.word	-1,.L79,0,.L323-.L79
+	.half	1
+	.byte	100
+	.word	.L325-.L79,.L203-.L79
+	.half	1
+	.byte	111
+	.word	.L326-.L79,.L324-.L79
+	.half	1
+	.byte	101
+	.word	.L329-.L79,.L328-.L79
+	.half	1
+	.byte	101
+	.word	.L46-.L79,.L330-.L79
+	.half	1
+	.byte	100
+	.word	.L331-.L79,.L47-.L79
+	.half	1
+	.byte	101
+	.word	0,0
+.L78:
+	.word	-1,.L79,0,.L203-.L79
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L209:
+	.word	0,0
+.L207:
+	.word	-1,.L79,0,.L324-.L79
+	.half	1
+	.byte	84
+	.word	.L46-.L79,.L47-.L79
+	.half	1
+	.byte	84
+	.word	0,0
+.L205:
+	.word	-1,.L79,0,.L323-.L79
+	.half	1
+	.byte	101
+	.word	.L208-.L79,.L203-.L79
+	.half	1
+	.byte	108
+	.word	.L323-.L79,.L324-.L79
+	.half	1
+	.byte	100
+	.word	.L327-.L79,.L328-.L79
+	.half	1
+	.byte	100
+	.word	.L46-.L79,.L330-.L79
+	.half	1
+	.byte	101
+	.word	.L330-.L79,.L47-.L79
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('echoUnpack')
+	.sect	'.debug_loc'
+.L225:
+	.word	-1,.L83,.L345-.L83,.L346-.L83
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L82:
+	.word	-1,.L83,0,.L216-.L83
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L218:
+	.word	-1,.L83,0,.L56-.L83
+	.half	1
+	.byte	101
+	.word	.L338-.L83,.L216-.L83
+	.half	1
+	.byte	111
+	.word	.L351-.L83,.L350-.L83
+	.half	1
+	.byte	101
+	.word	0,0
+.L231:
+	.word	-1,.L83,.L353-.L83,.L55-.L83
+	.half	1
+	.byte	82
+	.word	0,0
+.L222:
+	.word	-1,.L83,.L340-.L83,.L55-.L83
+	.half	1
+	.byte	110
+	.word	0,0
+.L229:
+	.word	-1,.L83,.L342-.L83,.L55-.L83
+	.half	1
+	.byte	88
+	.word	.L355-.L83,.L55-.L83
+	.half	1
+	.byte	84
+	.word	0,0
+.L224:
+	.word	-1,.L83,.L343-.L83,.L344-.L83
+	.half	1
+	.byte	90
+	.word	.L348-.L83,.L55-.L83
+	.half	1
+	.byte	90
+	.word	0,0
+.L219:
+	.word	-1,.L83,.L339-.L83,.L55-.L83
+	.half	1
+	.byte	109
+	.word	.L352-.L83,.L353-.L83
+	.half	1
+	.byte	100
+	.word	0,0
+.L226:
+	.word	-1,.L83,.L347-.L83,.L57-.L83
+	.half	1
+	.byte	91
+	.word	0,0
+.L227:
+	.word	0,0
+.L223:
+	.word	-1,.L83,.L341-.L83,.L342-.L83
+	.half	1
+	.byte	88
+	.word	0,0
+.L217:
+	.word	-1,.L83,0,.L336-.L83
+	.half	1
+	.byte	100
+	.word	.L337-.L83,.L216-.L83
+	.half	1
+	.byte	108
+	.word	.L349-.L83,.L350-.L83
+	.half	1
+	.byte	100
+	.word	.L354-.L83,.L55-.L83
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('tmp_connected_fn')
+	.sect	'.debug_loc'
+.L236:
+	.word	-1,.L69,0,.L235-.L69
+	.half	1
+	.byte	100
+	.word	0,0
+.L239:
+	.word	-1,.L69,0,.L235-.L69
+	.half	1
+	.byte	84
+	.word	0,0
+.L68:
+	.word	-1,.L69,0,.L235-.L69
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L238:
+	.word	-1,.L69,0,.L235-.L69
+	.half	1
+	.byte	101
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L566:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('echoInit')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L67,.L168-.L67
+	.sdecl	'.debug_frame',debug,cluster('tmp_connected_fn')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L566,.L69,.L235-.L69
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('echoAccept')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L71,.L174-.L71
+	.sdecl	'.debug_frame',debug,cluster('echoRecv')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L73,.L184-.L73
+	.sdecl	'.debug_frame',debug,cluster('echoError')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L75,.L194-.L75
+	.sdecl	'.debug_frame',debug,cluster('echoPoll')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L77,.L198-.L77
+	.sdecl	'.debug_frame',debug,cluster('echoSent')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L79,.L203-.L79
+	.sdecl	'.debug_frame',debug,cluster('echoSend')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L81,.L210-.L81
+	.sdecl	'.debug_frame',debug,cluster('echoUnpack')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L83,.L216-.L83
+	.sdecl	'.debug_frame',debug,cluster('echoClose')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L566,.L85,.L232-.L85
+	; Module end

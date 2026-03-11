@@ -1,0 +1,117 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc35068a --dep-file=Libraries/Ethernet/lwip/src/netif/ppp/auth.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc38x -D__CPU_TC38X__ --core=tc1.6.2 --fp-model=+float -D__CPU__=tc38x -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Geth/Eth -IG:\\\\Aurix_development_stdio\\\\MPC_Control_2025_11_25\\\\Ethernet\\\\Libraries\\\\Ethernet\\\\Phy_Rtl8211f -IG:\\\\Aurix_development_stdio\\\\MPC_Control_2025_11_25\\\\Ethernet\\\\Libraries\\\\Ethernet\\\\lwip\\\\port\\\\include -IG:\\\\Aurix_development_stdio\\\\MPC_Control_2025_11_25\\\\Ethernet\\\\Libraries\\\\Ethernet\\\\lwip\\\\src\\\\include -IG:\\\\Aurix_development_stdio\\\\MPC_Control_2025_11_25\\\\Ethernet\\\\Libraries\\\\Ethernet -IG:\\\\Aurix_development_stdio\\\\MPC_Control_2025_11_25\\\\Ethernet\\\\Libraries\\\\UART -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Platform/Tricore/Compilers -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Ssw/TC38A -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Dtm_PwmHl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Platform -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Mtu -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Cpu -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/If/Ccu6If -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Smu/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/SysSe/Comm -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/SysSe/Math -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Asclin/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Platform/Tricore -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Psi5/Psi5 -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Cpu/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Port/Io -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Fce/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Qspi/SpiMaster -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Hssl/Hssl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/PwmHl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Dts/Dts -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Smu/Smu -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/Icu -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/SysSe -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/TPwm -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Scu/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Evadc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Asclin -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Convctrl/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Can/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/If -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gpt12/IncrEnc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Edsadc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tim/In -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Dts -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Src -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Flash/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Pwm -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Mtu/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Qspi/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Fce/Crc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Psi5 -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tim/Timer -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Sent/Sent -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Dma/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Dma -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Edsadc/Edsadc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/PwmHl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Dtm_PwmHl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/_Lib/InternalMux -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Can/Can -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Sfr -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/_Lib/DataHandling -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/_Impl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Sfr/TC38A -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Evadc/Adc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/SysSe/Bsp -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/SysSe/General -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Can -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Sfr/TC38A/_Reg -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Trig -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Psi5s -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tim -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Configurations -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/TimerWithTrigger -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Pms/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Scu -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/_Lib -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Qspi -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Stm -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Dma/Dma -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Geth/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Eray/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Msc/Msc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Src/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Cpu/Trap -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Iom/Iom -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Asclin/Spi -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Port -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Flash -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Hssl/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/I2c/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Iom/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Asclin/Lin -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Atom -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/Timer -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/SysSe/Time -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Iom -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/_PinMap -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Eray/Eray -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tom -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Pms -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Port/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gpt12/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Sent -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Hssl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Atom/Timer -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/PwmBc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Eray -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Stm/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Asclin/Asc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Geth -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Qspi/SpiSlave -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Msc/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Stm/Timer -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Ssw -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/StdIf -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Msc -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Sent/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Timer -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/I2c -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Cpu/Irq -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Psi5s/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Configurations/Debug -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Dts/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Service/CpuGeneric/_Utilities -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Psi5/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/Infra/Ssw/TC38A/Tricore -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gtm/Tom/Pwm -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Fce -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Evadc/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Gpt12 -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Psi5s/Psi5s -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Edsadc/Std -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6 -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/I2c/I2c -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Iom/Driver -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Smu -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Convctrl -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A -IG:/Aurix_development_stdio/MPC_Control_2025_11_25/Ethernet/Libraries/iLLD/TC38A/Tricore/Ccu6/PwmHl -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o Libraries/Ethernet/lwip/src/netif/ppp/auth.src ../Libraries/Ethernet/lwip/src/netif/ppp/auth.c"
+	.compiler_name		"ctc"
+	;source	'../Libraries/Ethernet/lwip/src/netif/ppp/auth.c'
+
+	
+$TC162
+	
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L3:
+	.word	668
+	.half	3
+	.word	.L4
+	.byte	4
+.L2:
+	.byte	1
+	.byte	'../Libraries/Ethernet/lwip/src/netif/ppp/auth.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'G:\\Aurix_development_stdio\\MPC_Control_2025_11_25\\Ethernet\\Debug\\',0,12,1
+	.word	.L5
+	.byte	2
+	.byte	'short int',0,2,5,3
+	.byte	'__wchar_t',0,1,1,1
+	.word	209
+	.byte	2
+	.byte	'unsigned int',0,4,7,3
+	.byte	'__size_t',0,1,1,1
+	.word	240
+	.byte	2
+	.byte	'int',0,4,5,3
+	.byte	'__ptrdiff_t',0,1,1,1
+	.word	273
+	.byte	4,1,5
+	.word	300
+	.byte	3
+	.byte	'__codeptr',0,1,1,1
+	.word	302
+	.byte	3
+	.byte	'__intptr_t',0,1,1,1
+	.word	273
+	.byte	3
+	.byte	'__uintptr_t',0,1,1,1
+	.word	240
+	.byte	2
+	.byte	'unsigned char',0,1,8,3
+	.byte	'uint8',0,2,108,29
+	.word	364
+	.byte	2
+	.byte	'unsigned short int',0,2,7,3
+	.byte	'uint16',0,2,112,29
+	.word	395
+	.byte	2
+	.byte	'unsigned long int',0,4,7,3
+	.byte	'uint32',0,2,116,29
+	.word	432
+	.byte	2
+	.byte	'char',0,1,6,3
+	.byte	'sint8',0,2,125,29
+	.word	468
+	.byte	3
+	.byte	'sint16',0,2,129,1,29
+	.word	209
+	.byte	2
+	.byte	'long int',0,4,5,3
+	.byte	'sint32',0,2,134,1,29
+	.word	506
+	.byte	2
+	.byte	'long long int',0,8,5,3
+	.byte	'sint64',0,2,141,1,29
+	.word	534
+	.byte	2
+	.byte	'float',0,4,4,3
+	.byte	'float32',0,2,170,1,29
+	.word	567
+	.byte	6
+	.byte	'void',0,5
+	.word	593
+	.byte	3
+	.byte	'pvoid',0,3,54,28
+	.word	599
+	.byte	3
+	.byte	'Ifx_TickTime',0,3,76,28
+	.word	534
+	.byte	3
+	.byte	'u32_t',0,4,87,16
+	.word	432
+	.byte	3
+	.byte	'intmax_t',0,5,198,2,41
+	.word	534
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L4:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,22,0,3,8,58,15,59,15,57,15
+	.byte	73,19,0,0,4,21,0,54,15,0,0,5,15,0,73,19,0,0,6,59,0,3,8,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L5:
+	.word	.L7-.L6
+.L6:
+	.half	3
+	.word	.L9-.L8
+.L8:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'G:\\Aurix_development_stdio\\MPC_Control_2025_11_25\\Ethernet\\Libraries\\iLLD\\TC38A\\Tricore\\Cpu\\Std',0
+	.byte	'C:\\Infineon\\AURIX-Studio-1.10.10\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0,0
+	.byte	'../Libraries/Ethernet/lwip/src/netif/ppp/auth.c',0,0,0,0
+	.byte	'Platform_Types.h',0,1,0,0
+	.byte	'Ifx_Types.h',0,1,0,0
+	.byte	'G:\\\\Aurix_development_stdio\\\\MPC_Control_2025_11_25\\\\Ethernet\\\\Libraries\\\\Ethernet\\\\lwip\\\\port\\\\include\\arch\\cc.h',0
+	.byte	0,0,0
+	.byte	'stdint.h',0,2,0,0,0
+.L9:
+.L7:
+	; Module end

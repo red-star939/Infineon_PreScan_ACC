@@ -1,0 +1,32 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   2 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "Counter"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "C:\Program Files\Simcenter Prescan\Prescan_2211\matlab\MatlabCode\CompilationSheet\emlfcn_delta_steering_error.p:-1--2"\
+    }\
+    ChartData {\
+      Name         "delta_steeringwheeltotalOutput"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "C:\Program Files\Simcenter Prescan\Prescan_2211\matlab\MatlabCode\CompilationSheet\emlfcn_delta_steering_error.p:-1--2"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction
